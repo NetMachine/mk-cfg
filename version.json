@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "2.8.5",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.8.5.apk",
-  "sha256": "3df446759297cf1ed0656c37477b6c073ce00fbebba7d29bd367099f052f7b26",
-  "notes": "2.8.5: al cambiar de servidor la lista muestra «Cargando canales de…» y nunca la lista anterior; ajuste para apagar la vista previa al recorrer Servidores y Categorías (cambia solo con OK); Mis listas › Agregar dirección también busca en canales y categorías ocultos; los iconos propios de canal (de internet o desde archivo) llegan a los otros equipos con el respaldo, sin pisar lo editado en cada equipo; Favoritos en grilla o lista con estado, resolución, servidor y programa actual; ocultar y ordenar en grilla los botones de la barra de info y el menú principal; Ajustes reorganizados en secciones claras con iconos (mismas opciones); la mini ventana fuera de la app detecta si el equipo la permite y usa la ventana flotante propia o avisa."
+  "versionCode": 88,
+  "versionName": "2.8.6",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.8.6.apk",
+  "sha256": "ab286a8a5254dbdd481d3b7a5bae1aed80a932a9b0f978744fae4456af8811c5",
+  "notes": "2.8.6: inicio de canal más parejo, sin el doble «cargando» (empieza al tiro si el canal carga rápido; si no, espera un poco más) y sin «Cargando…» por cortes breves al empezar; la mini ventana vuelve a TV en vivo con su animación también en modo normal; Favoritos muestra solo la resolución pequeña bajo cada canal; los servidores se ven como IMKServer1, IMKServer2… en toda la app (los nuevos se proponen con el siguiente número); restaurar un respaldo baja de a uno solo el servidor anclado y Mis listas, con pantalla de progreso (el resto al abrirlos); botón «Limpiar caché» que borra solo lo que no se usa y dice cuántos MB liberó; ajuste opcional para no guardar los canales de categorías ocultas."
 }
