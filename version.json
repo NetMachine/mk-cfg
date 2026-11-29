@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "2.8.7",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.8.7.apk",
-  "sha256": "1b5dcfd420ca076cc04012dfd7594116abcd2b0957a029f8c33f82e2cbc416c4",
-  "notes": "2.8.7: Nueva sección Películas (fase 1): catálogo de películas de tus servidores, reproductor con barra, pausa, adelantar/retroceder, audio, subtítulos y seguir donde quedaste."
+  "versionCode": 90,
+  "versionName": "2.8.8",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.8.8.apk",
+  "sha256": "c79c9b291126662586939ab0f52d6cd0ae110b0c729b6b981b1140facdf3e39a",
+  "notes": "2.8.8: Películas y series: catálogo unificado de todos tus servidores con la mejor calidad, portada con destacadas y estrenos, Seguir viendo, series con siguiente episodio, Mi lista, subtítulos con formato fijo, resolución visible, idioma recordado y ocultar/ordenar categorías."
 }
