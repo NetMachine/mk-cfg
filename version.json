@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "2.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.0.apk",
-  "sha256": "e09e0ae712926cd33e0a9589063eba60f9f527f33964e47da9370378ea21d240",
-  "notes": "2.9.0: Películas y series: los subtítulos de internet ahora sí se ven, Atrás oculta la barra antes de salir, búfer mayor y reconexión sola (pasa a otra copia en el mismo minuto si falla), subtítulos de otra copia sin cambiar de servidor, carátulas y banner sin recortes y guardadas en disco, panel nuevo (Audio · Subtítulos · Calidad · Velocidad · Apagado), «Ocultar todo lo de adultos» (con PIN opcional), Top 10, vistas, «Porque viste…», saltar intro y búsqueda por voz."
+  "versionCode": 93,
+  "versionName": "2.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.1.apk",
+  "sha256": "0d6c9eaa5365f178c47d8967192795f41b12027f301bd87e06f2cfa9ee32a0ef",
+  "notes": "2.9.1: arreglado: en series adelantar o saltar la intro ya no vuelve al inicio (si el archivo no permite adelantar, avisa) y el aviso «Saltar intro» ya no queda pegado. Títulos limpios (sin DUAL, LATINO, 4K…), volumen recordado por sección y volumen extra para películas, opción «Cerrar por completo al salir», clave TMDB (desde el celular o en la credencial remota) para logo, fondos y pósters en alta y reparto con fotos, subtítulos sincronizados por archivo y más fuentes, portada y ficha nuevas, tamaño de carátulas, filtros, saltar créditos y perfiles (con Niños)."
 }
