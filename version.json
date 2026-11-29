@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "2.8.9",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.8.9.apk",
-  "sha256": "2132cfd01b713b269dc458055fcc9840e8ce92418a1f73df7447c9e8ac881006",
-  "notes": "2.8.9: Películas y series: portada nueva con destacadas a pantalla completa y fondo que sigue a la carátula, fichas con descripción, reparto y fondo grande, «Calidad» para cambiar a otra copia en el mismo minuto, y «Buscar subtítulos» (otras copias, internet o archivo .srt) con ajuste de sincronía."
+  "versionCode": 92,
+  "versionName": "2.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.0.apk",
+  "sha256": "e09e0ae712926cd33e0a9589063eba60f9f527f33964e47da9370378ea21d240",
+  "notes": "2.9.0: Películas y series: los subtítulos de internet ahora sí se ven, Atrás oculta la barra antes de salir, búfer mayor y reconexión sola (pasa a otra copia en el mismo minuto si falla), subtítulos de otra copia sin cambiar de servidor, carátulas y banner sin recortes y guardadas en disco, panel nuevo (Audio · Subtítulos · Calidad · Velocidad · Apagado), «Ocultar todo lo de adultos» (con PIN opcional), Top 10, vistas, «Porque viste…», saltar intro y búsqueda por voz."
 }
