@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "2.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.1.apk",
-  "sha256": "0d6c9eaa5365f178c47d8967192795f41b12027f301bd87e06f2cfa9ee32a0ef",
-  "notes": "2.9.1: arreglado: en series adelantar o saltar la intro ya no vuelve al inicio (si el archivo no permite adelantar, avisa) y el aviso «Saltar intro» ya no queda pegado. Títulos limpios (sin DUAL, LATINO, 4K…), volumen recordado por sección y volumen extra para películas, opción «Cerrar por completo al salir», clave TMDB (desde el celular o en la credencial remota) para logo, fondos y pósters en alta y reparto con fotos, subtítulos sincronizados por archivo y más fuentes, portada y ficha nuevas, tamaño de carátulas, filtros, saltar créditos y perfiles (con Niños)."
+  "versionCode": 94,
+  "versionName": "2.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.2.apk",
+  "sha256": "bcef5bb0ada5646b04364f283ad16bad6ad8e2759163e241a6fe882497edf9ba",
+  "notes": "2.9.2: Películas y Series con un solo menú lateral (◀ desde cualquier fila lo abre; arriba solo logo, red y hora), fondo de menús con blur real, transparencia o sólido (modo liviano automático en equipos lentos), foco arreglado con el control (Atrás vuelve al banner), banner sin mezclar fondo y texto, valoración con un decimal, títulos sin HDTS/CAM/TS, carátulas con valoración, resoluciones, idioma y Nuevo, tamaño de carátulas también en la portada, opción para ocultar infantiles (no anime), mini TV en vivo dentro de Películas y vuelta automática al último canal, pantalla de carga con los pasos reales, barra de info más completa, menú rápido con OK mantenido, filas Estrenos del año y Mejor valoradas, y episodios con miniatura."
 }
