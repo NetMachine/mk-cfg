@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "2.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.4.apk",
-  "sha256": "a752fde0ba4922fac2cee35ce3e5a8256444e6208e26e0fca9f638fcdd4d3e2f",
-  "notes": "2.9.4: Películas vuelven a reproducir (búfer en disco apagado por defecto y reintento sin búfer). «Ver ahora» prefiere inglés + Sub ES, luego inglés con subtítulos en la imagen y por último español. Sin subtítulos automáticos si el audio es español. Revisión automática de copias en la ficha («Buscando la mejor versión…»). Fondos difuminados en portada y ficha, logos nuevos TV y CINEMA, logo del título en la barra de info, pantalla de carga con datos, indicadores de carga. Adultos e infantiles ocultos por defecto (reversible); Acción/Guerra y afines primero."
+  "versionCode": 98,
+  "versionName": "2.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.5.apk",
+  "sha256": "ceda3b6a64ff8b8febbfec9b0bfaad94d74accee642c5be857270961f2dd37d1",
+  "notes": "2.9.5: Vigía de arranque: si la app se cierra o se cuelga sin error, al reabrir envía un informe cifrado (o por la red local a un equipo con token) y, tras 2 cierres seguidos, abre en modo seguro. TV en vivo: prueba el decodificador antes de reproducir, espera hasta 5 s si está ocupado y usa software mientras tanto, volviendo solo a hardware (aviso en la esquina). Ficha: ▲ desde Relacionadas vuelve a «Ver ahora», relacionadas más grandes, panel del actor con sus películas, transición suave al reproducir. Capítulos en películas (marcas, CH+/CH−, lista). Revisión de copias más rápida leyendo la cabecera. Estilo de subtítulos (fuente, color, borde, fondo, altura). Claves TMDB/subtítulos se pasan solas por la red local entre equipos con la misma clave."
 }
