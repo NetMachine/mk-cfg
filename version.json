@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "2.9.3",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.3.apk",
-  "sha256": "ab1d9b80ee3046d95faa474fb29ca188df415d89aaf53cc9d9000dd5b58dfb99",
-  "notes": "2.9.3: Películas renovada: menú de iconos fijo a la izquierda, portada nueva con tira de categorías (CH+/CH− saltan de fila), «Seguir viendo» mínimo, colores de TV en vivo, categorías con nombres limpios y unidas entre servidores, categorías especiales (4K, Latino, Castellano, Subtituladas, Sagas, Décadas, Navidad…) y prioridad de categorías; scroll igual al resto de la app con modo rápido al mantener la flecha; ficha nueva con la carátula que viaja desde la fila, reparto que crece al bajar, relacionadas y misma saga; menú de copias con copia recomendada, Sub ES verificado, señal y «Revisar copias»; «Ver ahora» automático con prioridad de idioma (Original + Sub ES por defecto); búfer en disco de varios minutos; mini TV en vivo con sonido; sin barra de info al iniciar y barra de info nueva."
+  "versionCode": 96,
+  "versionName": "2.9.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.3.1.apk",
+  "sha256": "0df4dcb3d9735a8f79692a219a4172693d10a89722abfc9cd6d7f1b88c2d58a8",
+  "notes": "2.9.3.1: Corrige: al entrar a Películas el menú quedaba abierto y no se podía salir."
 }
