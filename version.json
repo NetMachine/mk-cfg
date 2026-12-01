@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "2.9.7",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.7.apk",
-  "sha256": "fd42e537b3fa99f7725485bed4f8befeea8019f92d6654abfeab8a31b5fbb1f7",
-  "notes": "2.9.7: Subtítulos con altura según la pantalla y nueva opción «En la franja negra». Películas y Series: las carátulas se preparan al abrir (solo las que faltan) y se mueven sin saltos; transición continua entre Inicio y la ficha (el fondo y la carátula viajan) y vuelta exacta al mismo lugar. Fondo de Inicio difuminado con la carátula enfocada. Nuevo «Tamaño de carátulas en Inicio» y «Precargar carátulas al iniciar». «Te puede gustar» con imagen de fondo y logo. Audio sin idioma: se muestra el idioma probable. En el reproductor, ◀/▶ con la barra oculta solo la muestran. Búfer en disco apagado por defecto."
+  "versionCode": 101,
+  "versionName": "2.9.8",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.8.apk",
+  "sha256": "51f335496132bced043ff964348f5645625477d29b5edc1f006749fc7662e2e9",
+  "notes": "2.9.8: TV en vivo más estable en equipos que se cerraban (Fuse): el último canal parte con la pantalla quieta, al volver de la mini ventana el canal se reabre en la pantalla grande, registro por segundo para diagnóstico y nuevos ajustes «Decodificador de TV en vivo» (Automático/Hardware/Software) y «Superficie de TV en vivo»; tras un cierre la apertura siguiente no reproduce sola y usa software. Películas y Series: la barra y el menú ▲▼ aparecen al instante y el video ya no se traba al mostrar la barra o adelantar; barra más oscura; imagen Ajustar/Estirar/Agrandar; mientras corre una película todo lo demás queda en pausa y se libera memoria. Nuevo «Recomendar» en la ficha: envía la película a otro equipo de la casa y aparece en «Te recomendaron»."
 }
