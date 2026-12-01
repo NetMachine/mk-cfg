@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "2.10.2",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.2.apk",
-  "sha256": "db20765ba1c48426f56962cc0d9f33a0fa92cd240dc1afcd58aa5b22be455bc3",
-  "notes": "2.10.2: Películas y Series ya no entran a medias. Al entrar a la sección aparece una pantalla de carga centrada con el logo y «Cargando…», y el Inicio se muestra recién con todo listo: destacadas con su fondo y logo, Top 10, filas, carátulas y logos de los títulos. En todas las transiciones (abrir una ficha, volver con Atrás, Relacionadas, Ver todo, Buscar, Series y cerrar el video) «Cargando…» aparece en el mismo instante de apretar el botón, el fondo se difumina y todo se carga detrás en paralelo; la animación empieza solo cuando está todo. Los logos de los títulos quedan guardados en el equipo y arriba se ve siempre el logo de la carátula enfocada (o el título en texto elegante si no existe). Arreglado: al elegir una película en Relacionadas, su ficha mostraba el fondo de la anterior."
+  "versionCode": 106,
+  "versionName": "2.10.3",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.3.apk",
+  "sha256": "5251dd7419b73965aaddfa25f93bb86472028df6eb5e8dcdc217a066df882888",
+  "notes": "2.10.3: Películas más fluido y sin saltos. Al volver a Inicio desde una ficha el selector responde desde el primer toque. Abrir una ficha desde una carátula: aparece «Cargando…» y nada más se mueve; con la ficha lista, la carátula viaja a su lugar. Al volver con Atrás solo se difumina el fondo mientras Inicio carga detrás; luego la carátula vuelve a su lugar (si la ficha no se abrió desde una carátula, sin viaje). Ver todo, Buscar y las demás pantallas: «Cargando…» con la pantalla quieta y la transición recién con todo listo. El fondo de las filas pasa siempre de difuminado a difuminado (nunca nítido) y en Relacionadas los fondos se funden entre sí. Los logos de los títulos vuelven a aparecer solos al pasar por una carátula, y sin logo se ve el título limpio (sin DUAL, LAT, SUB, calidad ni año). Nuevo: Películas › Ajustes › «Fuentes web»: agrega páginas con video gratis (una o varias direcciones, desde la TV o desde el celular con un QR); la app revisa cada una, agrega las que sirven como fila propia en Películas y avisa cuáles no y por qué."
 }
