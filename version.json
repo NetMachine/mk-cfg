@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "2.10.4",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.4.apk",
-  "sha256": "3631bd3ae34ed3a0863a0b4ad283ad7451ca347e455330bcf63e31b1584b4888",
-  "notes": "2.10.4: En Inicio de Películas y Series el fondo pasa siempre de difuminado a difuminado (nunca nítido) con un fundido corto, y los fondos de las carátulas vecinas se preparan antes para que el cambio sea inmediato. Al volver de una ficha con Atrás ya no se oscurecen los textos, botones ni la carátula: solo cambia el fondo. Fondos difuminados más livianos y también en equipos donde antes no aparecían (Fuse). Menús y paneles de Películas y Series con fondo Sólido en todos los equipos (más fluido). En el reproductor, si cambias el audio a español se quitan los subtítulos y vuelven si regresas al otro idioma (los forzados se mantienen). Nuevo: todas las claves de API (TMDB, fanart.tv, TheTVDB, OpenSubtitles y SubDL) desde el celular con un QR, y se pasan solas a tus otros equipos de la red. Con «No guardar canales de categorías ocultas», el buscador de Mis listas también encuentra canales de esas categorías."
+  "versionCode": 108,
+  "versionName": "2.10.5",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.5.apk",
+  "sha256": "a4a303cdf02e24937636a926228da51f5b6689c0c0659abd1b3b53a53e9862e8",
+  "notes": "2.10.5: Arranque más tranquilo en Android 7 y superior (Fuse): el menú lateral ya no se despliega solo al abrir, los iconos entran de a poco y la guía y la verificación esperan a que se vaya el logo. Si la app se cierra al abrir, la siguiente apertura hace sola lo mismo que apretar Atrás durante el logo, y el registro anota cada etapa del arranque con su memoria y lo que dice el sistema del cierre. Al pasar entre la mini ventana y TV en vivo a pantalla completa el canal ya no se recarga: es la misma imagen que se agranda o se achica (en Android 7+ la superficie de TV en vivo pasa a TextureView). La barra de info, los controles y los menús de pantalla completa llegan hasta el borde de la pantalla, sin línea de video a los costados. En Películas y Series: los logos de los títulos salen en español por defecto, y la mini TV en vivo dentro de la sección viene apagada (se puede encender en Ajustes)."
 }
