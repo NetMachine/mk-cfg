@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "2.9.8",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.8.apk",
-  "sha256": "51f335496132bced043ff964348f5645625477d29b5edc1f006749fc7662e2e9",
-  "notes": "2.9.8: TV en vivo más estable en equipos que se cerraban (Fuse): el último canal parte con la pantalla quieta, al volver de la mini ventana el canal se reabre en la pantalla grande, registro por segundo para diagnóstico y nuevos ajustes «Decodificador de TV en vivo» (Automático/Hardware/Software) y «Superficie de TV en vivo»; tras un cierre la apertura siguiente no reproduce sola y usa software. Películas y Series: la barra y el menú ▲▼ aparecen al instante y el video ya no se traba al mostrar la barra o adelantar; barra más oscura; imagen Ajustar/Estirar/Agrandar; mientras corre una película todo lo demás queda en pausa y se libera memoria. Nuevo «Recomendar» en la ficha: envía la película a otro equipo de la casa y aparece en «Te recomendaron»."
+  "versionCode": 102,
+  "versionName": "2.9.9",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.9.apk",
+  "sha256": "86f410ce1dac82a3fd8091979beead2698ad2b61723e73693203e7cc2ffb2642",
+  "notes": "2.9.9: Películas y Series: barra de información con fondo negro sólido abajo que sube en degradado (ya no se ve transparente). El fondo de Inicio y el de la ficha son el mismo: entrar a la ficha no cambia nada, y al volver el fondo se difumina, los textos se van y la carátula vuelve a su fila. Al pulsar «Ver ahora» la carátula y la descripción se quedan en su lugar y la carga aparece encima (sin la ficha corrida ni saltos). Banner de Inicio más bajo, con el logo del título, descripción breve, botones más grandes («Ver ahora», «Más info», «Mi lista», «Copias»), carga junto con Inicio y abre la ficha con la misma transición de las carátulas. Subtítulos: los internos que el equipo no puede mostrar se marcan ✗ y los forzados se muestran como «solo carteles» (ya no cuentan como Sub ES)."
 }
