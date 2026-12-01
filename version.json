@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "2.9.6",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.6.apk",
-  "sha256": "89c0bada44b72fddd5106d299ee65d0ea3fa69b7722ba240fca511cd81b2e65e",
-  "notes": "2.9.6: Arreglado «Ver ahora» desde la ficha (se quedaba en el fondo sin reproducir). Portada de Películas y Series: la fila enfocada queda al centro y, al volver de la ficha, las filas entran con un fundido suave y el foco en la misma carátula. TV en vivo: indicador de carga hasta el primer cuadro al cambiar de canal; Ajustes que tardan muestran un círculo mientras trabajan. Capítulos también en MP4/MOV con pista de capítulos QuickTime."
+  "versionCode": 100,
+  "versionName": "2.9.7",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.9.7.apk",
+  "sha256": "fd42e537b3fa99f7725485bed4f8befeea8019f92d6654abfeab8a31b5fbb1f7",
+  "notes": "2.9.7: Subtítulos con altura según la pantalla y nueva opción «En la franja negra». Películas y Series: las carátulas se preparan al abrir (solo las que faltan) y se mueven sin saltos; transición continua entre Inicio y la ficha (el fondo y la carátula viajan) y vuelta exacta al mismo lugar. Fondo de Inicio difuminado con la carátula enfocada. Nuevo «Tamaño de carátulas en Inicio» y «Precargar carátulas al iniciar». «Te puede gustar» con imagen de fondo y logo. Audio sin idioma: se muestra el idioma probable. En el reproductor, ◀/▶ con la barra oculta solo la muestran. Búfer en disco apagado por defecto."
 }
