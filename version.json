@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "2.10.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.1.apk",
-  "sha256": "1ee230b63880d2a87284f40fc31c9b7fd8aae6634faf66778b9a66ae8d452619",
-  "notes": "2.10.1: Películas y Series más inmediatas y prolijas. Al apretar cualquier botón aparece al instante «Cargando…» con el fondo atenuado; la ficha y el Inicio se arman detrás y la animación empieza solo cuando todo está listo, así al volver a Inicio se navega fluido desde la primera pulsación. Portada: arreglados los botones del destacado que salían sin texto, más aire entre todo, sin descripción (solo logo, género, año, duración, valoración e idioma), imagen nítida arriba a la derecha que se funde a negro, etiqueta «DESTACADA · NUEVA» discreta y Top 10 más chico. Series usa la misma portada. Una sola carátula por película aunque las copias tengan títulos distintos (por ejemplo «Malditos bastardos» y «Bastardos sin gloria»), con todas sus copias y el título latino. Ajuste «Logo del título»: Automático (inglés, latino, España), Inglés o Español; si no hay logo, el título en texto elegante. Claves opcionales de fanart.tv y TheTVDB para más logos, carátulas y fondos (se comparten por la red local). Reproducción: arranca más rápido y junta más búfer tras un corte. Nuevo ajuste «Previsualización al adelantar» (miniatura sobre la barra; apagada en Android 6)."
+  "versionCode": 105,
+  "versionName": "2.10.2",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.2.apk",
+  "sha256": "db20765ba1c48426f56962cc0d9f33a0fa92cd240dc1afcd58aa5b22be455bc3",
+  "notes": "2.10.2: Películas y Series ya no entran a medias. Al entrar a la sección aparece una pantalla de carga centrada con el logo y «Cargando…», y el Inicio se muestra recién con todo listo: destacadas con su fondo y logo, Top 10, filas, carátulas y logos de los títulos. En todas las transiciones (abrir una ficha, volver con Atrás, Relacionadas, Ver todo, Buscar, Series y cerrar el video) «Cargando…» aparece en el mismo instante de apretar el botón, el fondo se difumina y todo se carga detrás en paralelo; la animación empieza solo cuando está todo. Los logos de los títulos quedan guardados en el equipo y arriba se ve siempre el logo de la carátula enfocada (o el título en texto elegante si no existe). Arreglado: al elegir una película en Relacionadas, su ficha mostraba el fondo de la anterior."
 }
