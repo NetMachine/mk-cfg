@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "2.10.3",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.3.apk",
-  "sha256": "5251dd7419b73965aaddfa25f93bb86472028df6eb5e8dcdc217a066df882888",
-  "notes": "2.10.3: Películas más fluido y sin saltos. Al volver a Inicio desde una ficha el selector responde desde el primer toque. Abrir una ficha desde una carátula: aparece «Cargando…» y nada más se mueve; con la ficha lista, la carátula viaja a su lugar. Al volver con Atrás solo se difumina el fondo mientras Inicio carga detrás; luego la carátula vuelve a su lugar (si la ficha no se abrió desde una carátula, sin viaje). Ver todo, Buscar y las demás pantallas: «Cargando…» con la pantalla quieta y la transición recién con todo listo. El fondo de las filas pasa siempre de difuminado a difuminado (nunca nítido) y en Relacionadas los fondos se funden entre sí. Los logos de los títulos vuelven a aparecer solos al pasar por una carátula, y sin logo se ve el título limpio (sin DUAL, LAT, SUB, calidad ni año). Nuevo: Películas › Ajustes › «Fuentes web»: agrega páginas con video gratis (una o varias direcciones, desde la TV o desde el celular con un QR); la app revisa cada una, agrega las que sirven como fila propia en Películas y avisa cuáles no y por qué."
+  "versionCode": 107,
+  "versionName": "2.10.4",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.4.apk",
+  "sha256": "3631bd3ae34ed3a0863a0b4ad283ad7451ca347e455330bcf63e31b1584b4888",
+  "notes": "2.10.4: En Inicio de Películas y Series el fondo pasa siempre de difuminado a difuminado (nunca nítido) con un fundido corto, y los fondos de las carátulas vecinas se preparan antes para que el cambio sea inmediato. Al volver de una ficha con Atrás ya no se oscurecen los textos, botones ni la carátula: solo cambia el fondo. Fondos difuminados más livianos y también en equipos donde antes no aparecían (Fuse). Menús y paneles de Películas y Series con fondo Sólido en todos los equipos (más fluido). En el reproductor, si cambias el audio a español se quitan los subtítulos y vuelven si regresas al otro idioma (los forzados se mantienen). Nuevo: todas las claves de API (TMDB, fanart.tv, TheTVDB, OpenSubtitles y SubDL) desde el celular con un QR, y se pasan solas a tus otros equipos de la red. Con «No guardar canales de categorías ocultas», el buscador de Mis listas también encuentra canales de esas categorías."
 }
