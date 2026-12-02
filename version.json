@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "2.10.5",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.5.apk",
-  "sha256": "a4a303cdf02e24937636a926228da51f5b6689c0c0659abd1b3b53a53e9862e8",
-  "notes": "2.10.5: Arranque más tranquilo en Android 7 y superior (Fuse): el menú lateral ya no se despliega solo al abrir, los iconos entran de a poco y la guía y la verificación esperan a que se vaya el logo. Si la app se cierra al abrir, la siguiente apertura hace sola lo mismo que apretar Atrás durante el logo, y el registro anota cada etapa del arranque con su memoria y lo que dice el sistema del cierre. Al pasar entre la mini ventana y TV en vivo a pantalla completa el canal ya no se recarga: es la misma imagen que se agranda o se achica (en Android 7+ la superficie de TV en vivo pasa a TextureView). La barra de info, los controles y los menús de pantalla completa llegan hasta el borde de la pantalla, sin línea de video a los costados. En Películas y Series: los logos de los títulos salen en español por defecto, y la mini TV en vivo dentro de la sección viene apagada (se puede encender en Ajustes)."
+  "versionCode": 109,
+  "versionName": "2.10.6",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.6.apk",
+  "sha256": "eeb81d7df4998f3ead05d28e1239939b4b00ff8224da074febfa2657d68b4cd1",
+  "notes": "2.10.6: Películas y Series: el 4K ya no sube la prioridad del reproductor por encima de la interfaz, la vista previa al adelantar se apaga sola en 4K y la verificación de canales se pausa mientras ves una película. Los subtítulos descargados o sincronizados se aplican sin recargar el video. Búfer dinámico (opción), salir de una ficha sin carátula ya no queda en «Cargando…», Buscar une Películas, Series y Actores, «Seguir viendo» con una tarjeta por serie, la ficha de serie recuerda temporada y episodio, episodios con copias de respaldo, «Siguiente episodio» y «Saltar intro/créditos», y limpieza de código sin uso. TV en vivo: SurfaceView por defecto en todos los equipos, menú de canales a pantalla completa precalentado con categorías vecinas listas y esqueleto con brillo mientras llega la información, avance continuo al mantener Arriba en el Fuse, y los nombres, iconos y aspecto propios de los canales viajan entre equipos con token y clave de cifrado."
 }
