@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "2.10.11",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.11.apk",
-  "sha256": "6946265a8a0caad7439aad43f563f244e9f16bd80a2ef8f0f4765bc121d4925d",
-  "size": 5118719,
-  "notes": "2.10.11:\n- Arranque y memoria más livianos.\n- Vuelta más rápida al canal al salir de Películas y Series.\n- Ficha de serie: Reparto › Episodios › Relacionadas, navegables, con la descripción del episodio.\n- Relacionadas más grandes, sin repetidos y con fondo que cambia; reparto desde TMDB cuando falta.\n- Títulos limpios en Películas y Series; episodios en el menú del reproductor.\n- Atrás vuelve entre fichas y botón Inicio para ir a la portada.\n- Mis listas: los canales ya no desaparecen.\n- Editar y agregar canales desde el menú de TV en vivo; los cambios llegan a todos los equipos.\n- Pantalla completa limpia: el video crece sin barra de info."
+  "versionCode": 115,
+  "versionName": "2.10.12",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.12.apk",
+  "sha256": "68b77f11e5df009d7fa367d022937660b41e67d03f9e7e5e83752b0a215c8e7b",
+  "size": 5135105,
+  "notes": "2.10.12:\n- Animación más fluida al pasar de TV en vivo a la ventanita.\n- Mis listas: los canales agregados aparecen siempre y los cambios se guardan aunque salgas de golpe.\n- Cambiar nombre o icono afecta solo a ese canal; «Ir a Mis listas» abre el canal correcto (o te deja elegir).\n- El segundo OK amplía aunque el canal haya cambiado de dirección.\n- Sin aviso falso de «Sin internet» ni ms en rojo al abrir o volver.\n- Series: nueva sección Episodios en la ficha y en el menú del reproductor, con nombres de episodio desde internet.\n- Series repetidas («Flash» / «The Flash») unidas en una sola carátula.\n- Relacionadas más rápidas; reparto centrado; etiqueta de resolución legible.\n- Mini TV dentro de Películas y Series: apagada por defecto (Ajustes)."
 }
