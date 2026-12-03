@@ -1,7 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "2.10.10",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.10.apk",
-  "sha256": "318ccf816db0cb4ac26b3f43e834450ee7d26bf57563a0066491b65557eff899",
-  "notes": "2.10.10:\n- Películas y Series funcionan aparte: al volver, TV en vivo recupera toda su memoria y retoma el canal sin cortes.\n- Entrar y salir de Películas con fundido, sin pantalla negra.\n- Series con ficha como la de películas y Top 10 de series; «Relacionados» en las fichas; imagen de cada episodio.\n- Menú del reproductor más oscuro, se cierra con un solo Atrás y muestra las opciones completas en fila, con nombres de audio y subtítulos limpios («Español (Latino)», «Inglés · 5.1»).\n- Buscar en Películas sin parpadeos; barra de avance y volumen se mueven suaves.\n- Buscar en TV en vivo también encuentra canales de categorías ocultas no guardadas.\n- Mis listas: los canales que desaparecen se ven atenuados con su motivo; más formatos de Fuentes web."
+  "versionCode": 114,
+  "versionName": "2.10.11",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.11.apk",
+  "sha256": "6946265a8a0caad7439aad43f563f244e9f16bd80a2ef8f0f4765bc121d4925d",
+  "size": 5118719,
+  "notes": "2.10.11:\n- Arranque y memoria más livianos.\n- Vuelta más rápida al canal al salir de Películas y Series.\n- Ficha de serie: Reparto › Episodios › Relacionadas, navegables, con la descripción del episodio.\n- Relacionadas más grandes, sin repetidos y con fondo que cambia; reparto desde TMDB cuando falta.\n- Títulos limpios en Películas y Series; episodios en el menú del reproductor.\n- Atrás vuelve entre fichas y botón Inicio para ir a la portada.\n- Mis listas: los canales ya no desaparecen.\n- Editar y agregar canales desde el menú de TV en vivo; los cambios llegan a todos los equipos.\n- Pantalla completa limpia: el video crece sin barra de info."
 }
