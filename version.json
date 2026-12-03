@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "2.10.8",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.8.apk",
-  "sha256": "2f4e39636d87ab7e0223b2224f80ac788867ed1ea850bd515e5773209e9a0319",
-  "notes": "2.10.8: Películas y Series: al adelantar o retroceder la película queda en pausa y una viñeta sobre la barra muestra el cuadro del destino con su minuto; al soltar la tecla sigue desde ese mismo cuadro. Menú del reproductor nuevo, pegado bajo la barra de info como en TV en vivo, con filas horizontales y Capítulos con miniatura; un Atrás cierra todo. En Inicio ya no asoma la fila anterior al cambiar de carátula ni al volver de una ficha. «Mejor versión» muestra solo datos reales. Resoluciones: MKV leídas desde el códec, reintento al abrir Copias, botón «Revisar resoluciones» y «No se pudo leer (servidor)» cuando no hay caso. Series: temporadas y capítulos de todas las copias juntos, cada capítulo con su mejor versión. El subtítulo que funcionó se aplica directo al volver a abrir. TV en vivo: la lista de canales se desplaza solo al llegar al borde. Nuevo indicador de volumen centrado arriba. Viñeta, miniaturas y menú nuevo se pueden apagar en Ajustes › Avanzado."
+  "versionCode": 112,
+  "versionName": "2.10.9",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.9.apk",
+  "sha256": "9a8dbaec44303875f27e7458e60754999753bbfb57ef0e3f81b43cc6b339b727",
+  "notes": "2.10.9: Películas: sin miniaturas (al adelantar ya no aparece nada sobre la barra; Capítulos es una lista liviana con minuto, nombre y duración) y se corrigió una causa de cierre en equipos Android 6 con videos 4K. Inicio: la zona del título ya no deja ver la fila de arriba al abrir o cerrar una ficha ni al bajar del banner; las fichas abiertas desde «Te puede gustar» muestran su carátula; al volver de una ficha, Top 10, «Te puede gustar», «Seguir viendo» y la tira de categorías quedan donde estaban. Nuevos ajustes para ocultar el título con logotipo (las filas usan toda la pantalla), Destacados, Top 10 y «Te puede gustar». Series: la ficha abre sin quedarse en «Cargando…» y el menú del reproductor permite saltar a cualquier temporada y episodio, con su imagen. Menú del reproductor con fondo negro continuo con la barra y cierre suave."
 }
