@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "2.10.9",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.9.apk",
-  "sha256": "9a8dbaec44303875f27e7458e60754999753bbfb57ef0e3f81b43cc6b339b727",
-  "notes": "2.10.9: Películas: sin miniaturas (al adelantar ya no aparece nada sobre la barra; Capítulos es una lista liviana con minuto, nombre y duración) y se corrigió una causa de cierre en equipos Android 6 con videos 4K. Inicio: la zona del título ya no deja ver la fila de arriba al abrir o cerrar una ficha ni al bajar del banner; las fichas abiertas desde «Te puede gustar» muestran su carátula; al volver de una ficha, Top 10, «Te puede gustar», «Seguir viendo» y la tira de categorías quedan donde estaban. Nuevos ajustes para ocultar el título con logotipo (las filas usan toda la pantalla), Destacados, Top 10 y «Te puede gustar». Series: la ficha abre sin quedarse en «Cargando…» y el menú del reproductor permite saltar a cualquier temporada y episodio, con su imagen. Menú del reproductor con fondo negro continuo con la barra y cierre suave."
+  "versionCode": 113,
+  "versionName": "2.10.10",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.10.apk",
+  "sha256": "318ccf816db0cb4ac26b3f43e834450ee7d26bf57563a0066491b65557eff899",
+  "notes": "2.10.10:\n- Películas y Series funcionan aparte: al volver, TV en vivo recupera toda su memoria y retoma el canal sin cortes.\n- Entrar y salir de Películas con fundido, sin pantalla negra.\n- Series con ficha como la de películas y Top 10 de series; «Relacionados» en las fichas; imagen de cada episodio.\n- Menú del reproductor más oscuro, se cierra con un solo Atrás y muestra las opciones completas en fila, con nombres de audio y subtítulos limpios («Español (Latino)», «Inglés · 5.1»).\n- Buscar en Películas sin parpadeos; barra de avance y volumen se mueven suaves.\n- Buscar en TV en vivo también encuentra canales de categorías ocultas no guardadas.\n- Mis listas: los canales que desaparecen se ven atenuados con su motivo; más formatos de Fuentes web."
 }
