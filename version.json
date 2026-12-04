@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "2.10.12",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.12.apk",
-  "sha256": "68b77f11e5df009d7fa367d022937660b41e67d03f9e7e5e83752b0a215c8e7b",
-  "size": 5135105,
-  "notes": "2.10.12:\n- Animación más fluida al pasar de TV en vivo a la ventanita.\n- Mis listas: los canales agregados aparecen siempre y los cambios se guardan aunque salgas de golpe.\n- Cambiar nombre o icono afecta solo a ese canal; «Ir a Mis listas» abre el canal correcto (o te deja elegir).\n- El segundo OK amplía aunque el canal haya cambiado de dirección.\n- Sin aviso falso de «Sin internet» ni ms en rojo al abrir o volver.\n- Series: nueva sección Episodios en la ficha y en el menú del reproductor, con nombres de episodio desde internet.\n- Series repetidas («Flash» / «The Flash») unidas en una sola carátula.\n- Relacionadas más rápidas; reparto centrado; etiqueta de resolución legible.\n- Mini TV dentro de Películas y Series: apagada por defecto (Ajustes)."
+  "versionCode": 116,
+  "versionName": "2.10.13",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.13.apk",
+  "sha256": "aa5bdeeadf951ee803ab6b75df549dd2bf2b92b91238fb6fe20357dba84f0af5",
+  "size": 5167875,
+  "notes": "2.10.13:\n- Menú de TV en vivo: nueva entrada «Series» bajo «Películas» (abre directo en Series; se puede ocultar).\n- Películas/Series: ▶ cierra el menú lateral y vuelve a la carátula donde estabas.\n- Mis listas › Agregar dirección: «Todos los canales» carga más rápido y los ocultos muestran nombre y resolución.\n- Servidores: números IMKServer seguidos (activos primero, desactivados al final) y opción para revisar copias repetidas (borra solo si confirmas).\n- Iconos/nombres propios y ocultos antiguos pasan a cada canal y lista (sin perder nada).\n- Series y películas repetidas se unen mejor (también con títulos traducidos) sin juntar remakes.\n- Animaciones de TV en vivo: iconos y precargas siguen apenas termina la animación.\n- Mis listas: el cambio se guarda al instante; la republicación va aparte y agrupada.\n- Mini TV en Películas: aparece al instante y entra la imagen apenas TV en vivo suelta la conexión.\n- Menú del reproductor: misma animación; episodios y datos preparados antes para que la primera apertura sea fluida.\n- «Leyendo archivos…» hasta que la reproducción está lista, sin cortes al empezar.\n- Menos cortes a mitad de película (búfer mayor y reconexión rápida); cada corte queda en el Registro.\n- La carátula ya no desaparece mientras carga la ficha.\n- Cambio de audio: aviso «Cambiando audio…» la primera vez (vuelve al anterior si falla).\n- Subtítulos: botón «Desactivar subtítulos», búsqueda automática en OpenSubtitles al abrir, tamaño «Muy grande»; «otra copia» oculto (Ajustes).\n- Tiempos de carga de Películas/Series anotados en el Registro."
 }
