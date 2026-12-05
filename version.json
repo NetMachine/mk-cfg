@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "2.10.20",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.20.apk",
-  "sha256": "16121c0095fc433eb756578c1068467d016119d0bb11ca6062a96ff7d7388a11",
-  "size": 5282582,
-  "notes": "2.10.20:\n- Mis listas: si una dirección no responde, se prueba la otra en paralelo y se pasa en unos 3 s (antes hasta 25 s).\n- Imagen trabada con búfer sano: pasa sola a otra dirección.\n- Favoritos de Mis listas se conservan aunque cambie la dirección del canal.\n- Aplicar un respaldo con las mismas listas ya no congela la app.\n- Logo de inicio más corto.\n- Subtítulos: tamaño corregido y nueva opción «Borde + sombra».\n- Volumen reforzado en la mini TV de Películas/Series y en TV en vivo.\n- Mini TV de Películas más rápida al abrir.\n- Fotos del reparto más grandes en la ficha."
+  "versionCode": 124,
+  "versionName": "2.10.21",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.21.apk",
+  "sha256": "4356eb8bcb891acc6f3aa1febfa9888810647fd1640923176f442a92f1df6bf7",
+  "size": 5282569,
+  "notes": "2.10.21:\n- Mis listas: se quitan solos los canales duplicados (Nacionales en «iMONKEy»).\n- Agregar dirección en Mis listas abre mucho más rápido (sin leer todos los canales).\n- Listas grandes se leen con menos memoria; recorrer la lista de canales más liviano.\n- Películas: si una fuente se corta dos veces, pasa sola a otra fuente en el mismo minuto.\n- Películas: la ficha suma fuentes con otro nombre (título original, p. ej. en inglés).\n- Relacionadas sin películas repetidas.\n- Mini TV de Películas parte antes.\n- Registro más claro (película y fuente elegidas; tiempos de la mini TV)."
 }
