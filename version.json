@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "2.10.18",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.18.apk",
-  "sha256": "c6d654cb96da1f90cc5c3665fc92f7782b083ec06c82c3a50a6539d00b12eaac",
-  "size": 5266173,
-  "notes": "2.10.18:\n- Guía: solo para tu lista anclada, Favoritos y Mis listas (unos 147 canales, no 1468); un canal de otro servidor recibe su guía al abrirlo. «Verificar» empieza al instante (la guía espera) y su indicador ya no se congela.\n- Zapping automático: funciona aunque la app recién se abra en el último canal y cada salto abre desde la precarga (salvo cuentas de 1 conexión, donde la precarga se apaga sola).\n- La lista de canales de pantalla completa queda lista y dibujada durante el logo: su primera aparición es fluida.\n- Películas y Series: entrada directa a su pantalla de carga (sin el «Cargando…» chico); botón «Mini TV en vivo» en su menú; la mini vuelve sola al terminar una película o episodio.\n- Mini ventana de pantalla completa y Multivista: elegir canal por tu lista anclada / Mis listas con sus categorías.\n- Menos basura de memoria y el menú lateral ya no toma el foco solo."
+  "versionCode": 122,
+  "versionName": "2.10.19",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.19.apk",
+  "sha256": "db23ce1ebb6d03ff6cb82b6b2895a9cabaeea3410495999cb424c83c7bc51511",
+  "size": 5266170,
+  "notes": "2.10.19:\n- Películas y Series con la mini TV encendida: el canal en vivo se desliza y se achica hasta la esquina de la mini antes de abrir (igual en todos los equipos).\n- Un canal cuyo audio no se puede decodificar ya no cierra la app: se abre sin audio con aviso o pasa a otra dirección.\n- Tope de reintentos: un canal que falla 6 veces seguidas se detiene con aviso en vez de insistir.\n- El zapping automático salta los canales caídos.\n- Menos memoria: listas grandes se guardan por partes, Favoritos más livianos y la memoria del zapping se libera sola."
 }
