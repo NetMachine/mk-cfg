@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "2.10.19",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.19.apk",
-  "sha256": "db23ce1ebb6d03ff6cb82b6b2895a9cabaeea3410495999cb424c83c7bc51511",
-  "size": 5266170,
-  "notes": "2.10.19:\n- Películas y Series con la mini TV encendida: el canal en vivo se desliza y se achica hasta la esquina de la mini antes de abrir (igual en todos los equipos).\n- Un canal cuyo audio no se puede decodificar ya no cierra la app: se abre sin audio con aviso o pasa a otra dirección.\n- Tope de reintentos: un canal que falla 6 veces seguidas se detiene con aviso en vez de insistir.\n- El zapping automático salta los canales caídos.\n- Menos memoria: listas grandes se guardan por partes, Favoritos más livianos y la memoria del zapping se libera sola."
+  "versionCode": 123,
+  "versionName": "2.10.20",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.20.apk",
+  "sha256": "16121c0095fc433eb756578c1068467d016119d0bb11ca6062a96ff7d7388a11",
+  "size": 5282582,
+  "notes": "2.10.20:\n- Mis listas: si una dirección no responde, se prueba la otra en paralelo y se pasa en unos 3 s (antes hasta 25 s).\n- Imagen trabada con búfer sano: pasa sola a otra dirección.\n- Favoritos de Mis listas se conservan aunque cambie la dirección del canal.\n- Aplicar un respaldo con las mismas listas ya no congela la app.\n- Logo de inicio más corto.\n- Subtítulos: tamaño corregido y nueva opción «Borde + sombra».\n- Volumen reforzado en la mini TV de Películas/Series y en TV en vivo.\n- Mini TV de Películas más rápida al abrir.\n- Fotos del reparto más grandes en la ficha."
 }
