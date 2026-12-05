@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "2.10.15",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.15.apk",
-  "sha256": "4ff893dbfc9812dd314b9b0d990e8b08180498313fe26818e76c0fad4df6ae52",
-  "size": 5184242,
-  "notes": "2.10.15:\n- Inicio de la app: el logo es la pantalla de carga real. Muestra cada fase (guía, verificación de canales en uso, menú, reproducción) y entrega la app recién con todo listo y el canal estable, para evitar cortes justo al empezar.\n- En el Fuse, el último canal ahora también parte mientras se ve el logo.\n- Más fluidez general: el trabajo de fondo corre limitado, con prioridad baja y en pausa durante animaciones y durante el inicio.\n- TV en vivo con muchos canales: búsqueda indexada (rápida en cada letra; si no encuentra por inicio de palabra, busca como antes), lista por ventanas con precarga al bajar rápido, verificación automática solo de los canales en uso.\n- Películas y Series: las carátulas ya vistas no se recargan al volver de una película; las que salían vacías se reintentan solas.\n- La carátula vuelve viajando a Inicio también después de reproducir, y viaja al abrir desde el buscador.\n- Relacionadas y Reparto con espacios más ordenados.\n- Buscador de Películas/Series más liviano al escribir."
+  "versionCode": 119,
+  "versionName": "2.10.16",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.16.apk",
+  "sha256": "9bb8e346608705f477831ca7755bad5bd1e98d3ec2aa2c53aaa100aa76092315",
+  "size": 5217008,
+  "notes": "2.10.16:\n- Inicio de la app: el logo entrega la app como máximo a los 12 s aunque algo no responda.\n- TV en vivo: si un canal se congela, se recarga solo y en silencio; reintentos más espaciados ante errores del servidor (evita cierres); subir/bajar canal en pantalla completa más confiable.\n- Guía y verificación ya no compiten con el cambio de canal; iconos de Mis listas siempre listos y sin revisión de todos los canales en segundo plano.\n- Volumen: cada sección recuerda el volumen que dejaste (opción de volumen en décimas, apagada por defecto).\n- Mis listas: canales sin dirección marcados con propuestas de reasignación (se aplican solo si las aceptas), ocultar categorías o canales, borrar varias direcciones alternativas a la vez, secciones plegables y el gestor de iconos ya no se cierra al elegir.\n- Películas y Series: Inicio queda listo en memoria al ir y volver de otras pantallas; carátulas de las primeras filas guardadas a su tamaño exacto para entrar más rápido; buscador sobre base local.\n- Arranque más liviano en Android 7+ (perfil de compilación incluido) y menos trabajo de fondo en general."
 }
