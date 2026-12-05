@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "2.10.17",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.17.apk",
-  "sha256": "7ad9959dcb5840cd7703b6a6de0eb5e8b474085a73c839baa96b335ba3764909",
-  "size": 5233396,
-  "notes": "2.10.17:\n- Listas: se borran una sola vez las listas desactivadas que aparecían como IMKServer en la fila Servidores (quedan solo las activas, numeradas 1..9). La lista anclada, Mis listas, Mi lista y los portales STB no se tocan. Las borradas no vuelven solas desde un respaldo.\n- TV en vivo: zapping más rápido (abre solo el canal donde te detienes, nombre al instante, precarga del canal siguiente sin decodificar); servidores que no responden se esperan como máximo 4 s.\n- Películas y Series: tras 2 errores de una copia salta a otra; pantalla de carga unificada (la de Series); textos y logotipos un poco más grandes; logotipos oscuros legibles; aviso la primera vez que se prepara el catálogo.\n- Mini TV de Películas/Series arriba a la derecha y más grande, con ajustes de esquina, tamaño, margen, sonido y más.\n- Menos tirones y animaciones de video más alineadas; el menú lateral ya no toma el foco solo al iniciar."
+  "versionCode": 121,
+  "versionName": "2.10.18",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.18.apk",
+  "sha256": "c6d654cb96da1f90cc5c3665fc92f7782b083ec06c82c3a50a6539d00b12eaac",
+  "size": 5266173,
+  "notes": "2.10.18:\n- Guía: solo para tu lista anclada, Favoritos y Mis listas (unos 147 canales, no 1468); un canal de otro servidor recibe su guía al abrirlo. «Verificar» empieza al instante (la guía espera) y su indicador ya no se congela.\n- Zapping automático: funciona aunque la app recién se abra en el último canal y cada salto abre desde la precarga (salvo cuentas de 1 conexión, donde la precarga se apaga sola).\n- La lista de canales de pantalla completa queda lista y dibujada durante el logo: su primera aparición es fluida.\n- Películas y Series: entrada directa a su pantalla de carga (sin el «Cargando…» chico); botón «Mini TV en vivo» en su menú; la mini vuelve sola al terminar una película o episodio.\n- Mini ventana de pantalla completa y Multivista: elegir canal por tu lista anclada / Mis listas con sus categorías.\n- Menos basura de memoria y el menú lateral ya no toma el foco solo."
 }
