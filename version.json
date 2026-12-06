@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "2.10.23",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.23.apk",
-  "sha256": "bca747c69e46adda05312d8d84cdbe5a6f35d26de7d4851be4624f0880b1bd35",
-  "size": 5299026,
-  "notes": "2.10.23:\n- Lista de canales en pantalla completa sin tirones al abrirla, y recorrido de la lista más suave.\n- Guía de todos los canales cargada en trozos chicos, nunca en el primer minuto mientras usas la app; fuentes vacías no se vuelven a bajar en 24 h.\n- Al volver de Películas la guía sigue en memoria y lo de fondo espera unos segundos.\n- Películas: al abrir una película no corre trabajo de fondo pesado.\n- TV en vivo: reconexión rápida sin retrasar el directo (último cuadro en pantalla) y cambio a otra dirección del canal ante cortes largos; direcciones caídas se recuerdan unas horas.\n- Nueva opción en Ajustes › Reproductor: «Colchón gradual anticortes» (apagada).\n- Perfil de compilación completo; en Android 9+ sin compilar se ofrece una vez reinstalar para que la app vaya más fluida."
+  "versionCode": 127,
+  "versionName": "2.10.23.1",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.23.1.apk",
+  "sha256": "56ce08bafdd56dfca283c09da23cd8c7a3cb8da81e16a142e555f79441ceb98e",
+  "size": 5298983,
+  "notes": "2.10.23.1:\n- Corrige la instalación en Fuse (abre a la primera, sin reiniciar): vuelve el instalador normal.\n- Quita el aviso de recompilar la app.\n- Corrige el tiempo de arranque en el reporte."
 }
