@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "2.10.21",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.21.apk",
-  "sha256": "4356eb8bcb891acc6f3aa1febfa9888810647fd1640923176f442a92f1df6bf7",
-  "size": 5282569,
-  "notes": "2.10.21:\n- Mis listas: se quitan solos los canales duplicados (Nacionales en «iMONKEy»).\n- Agregar dirección en Mis listas abre mucho más rápido (sin leer todos los canales).\n- Listas grandes se leen con menos memoria; recorrer la lista de canales más liviano.\n- Películas: si una fuente se corta dos veces, pasa sola a otra fuente en el mismo minuto.\n- Películas: la ficha suma fuentes con otro nombre (título original, p. ej. en inglés).\n- Relacionadas sin películas repetidas.\n- Mini TV de Películas parte antes.\n- Registro más claro (película y fuente elegidas; tiempos de la mini TV)."
+  "versionCode": 125,
+  "versionName": "2.10.22",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.22.apk",
+  "sha256": "ec9c2e991c96e6ec2a042d083baef7dd07c1785c7bd712b148d4766ac8c56719",
+  "size": 5299014,
+  "notes": "2.10.22:\n- Mini TV de Películas: si el servidor responde con error reintenta 2 veces antes de cerrarse; parte antes y no compite con la lectura de fuentes.\n- Mis listas: el menú del canal ya no sugiere otro canal que comparte el mismo número en el servidor (avisa en su lugar).\n- Recorrer la lista de canales más fluido: la guía de cada canal queda en memoria (sin consultas al mover el foco).\n- Guía para todos los canales de los servidores cargados, cargada de a poco y después del primer canal; sin bajar guías de servidores no cargados ni de fuentes vacías.\n- Equipos Android 7+: compilación más completa al instalar (próximas actualizaciones se instalan con perfil de compilación)."
 }
