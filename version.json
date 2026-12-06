@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "2.10.22",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.22.apk",
-  "sha256": "ec9c2e991c96e6ec2a042d083baef7dd07c1785c7bd712b148d4766ac8c56719",
-  "size": 5299014,
-  "notes": "2.10.22:\n- Mini TV de Películas: si el servidor responde con error reintenta 2 veces antes de cerrarse; parte antes y no compite con la lectura de fuentes.\n- Mis listas: el menú del canal ya no sugiere otro canal que comparte el mismo número en el servidor (avisa en su lugar).\n- Recorrer la lista de canales más fluido: la guía de cada canal queda en memoria (sin consultas al mover el foco).\n- Guía para todos los canales de los servidores cargados, cargada de a poco y después del primer canal; sin bajar guías de servidores no cargados ni de fuentes vacías.\n- Equipos Android 7+: compilación más completa al instalar (próximas actualizaciones se instalan con perfil de compilación)."
+  "versionCode": 126,
+  "versionName": "2.10.23",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.23.apk",
+  "sha256": "bca747c69e46adda05312d8d84cdbe5a6f35d26de7d4851be4624f0880b1bd35",
+  "size": 5299026,
+  "notes": "2.10.23:\n- Lista de canales en pantalla completa sin tirones al abrirla, y recorrido de la lista más suave.\n- Guía de todos los canales cargada en trozos chicos, nunca en el primer minuto mientras usas la app; fuentes vacías no se vuelven a bajar en 24 h.\n- Al volver de Películas la guía sigue en memoria y lo de fondo espera unos segundos.\n- Películas: al abrir una película no corre trabajo de fondo pesado.\n- TV en vivo: reconexión rápida sin retrasar el directo (último cuadro en pantalla) y cambio a otra dirección del canal ante cortes largos; direcciones caídas se recuerdan unas horas.\n- Nueva opción en Ajustes › Reproductor: «Colchón gradual anticortes» (apagada).\n- Perfil de compilación completo; en Android 9+ sin compilar se ofrece una vez reinstalar para que la app vaya más fluida."
 }
