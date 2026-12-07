@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "2.10.25",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.25.apk",
-  "sha256": "e86865f67a30d6e77d87ba1f9efb09a68edefb0974c60534edc016750433e580",
-  "size": 5331745,
-  "notes": "2.10.25:\n- Películas/Series: Inicio sin cabecera ni título arriba; la carátula enfocada crece sobre las vecinas y al abrirla se agranda hacia la ficha.\n- Mini TV más fluida mientras se arma Inicio: si va lenta se reconecta sola.\n- Sin pantallas negras al entrar a Películas/Series ni al volver a TV en vivo (imagen del último cuadro o fondo de la carga)."
+  "versionCode": 130,
+  "versionName": "2.10.25.1",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.25.1.apk",
+  "sha256": "8c9ff19be3e78bb14bcb01c6c08e25fb07f21a7162ee939876373e7946d51c05",
+  "size": 5331765,
+  "notes": "2.10.25.1:\n- TV en vivo: al entrar a Películas/Series se libera del todo el reproductor y al volver se crea uno nuevo (corrige que ningún canal diera imagen al volver).\n- Si un canal no responde en 8 s sin cargar nada, el reproductor se rehace solo.\n- Películas: de la ficha a la carga y al video con el mismo fondo, sin carátula grande ni negros.\n- Al volver a TV en vivo, sin el fondo degradado.\n- Mini TV: traspaso más limpio y con menos gasto."
 }
