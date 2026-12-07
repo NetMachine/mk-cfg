@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "2.10.23.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.23.1.apk",
-  "sha256": "56ce08bafdd56dfca283c09da23cd8c7a3cb8da81e16a142e555f79441ceb98e",
-  "size": 5298983,
-  "notes": "2.10.23.1:\n- Corrige la instalación en Fuse (abre a la primera, sin reiniciar): vuelve el instalador normal.\n- Quita el aviso de recompilar la app.\n- Corrige el tiempo de arranque en el reporte."
+  "versionCode": 128,
+  "versionName": "2.10.24",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.24.apk",
+  "sha256": "ca2456c6d93c894bb0f506a077802d75878f2137a89702fd3bc37e1e10341f45",
+  "size": 5315360,
+  "notes": "2.10.24:\n- Arranque mínimo en equipos con poca memoria (Fuse): primero canal y lista; lo demás entra de a uno.\n- Guía más liviana al arrancar y RAM más estable toda la sesión.\n- Interruptor para apagar todo el registro y monitoreo.\n- Películas/Series: Inicio desde lo guardado, más fluidez, mini que se reconecta sola si se congela y aviso del motivo si se cierra.\n- 403 a mitad de canal: reintento silencioso y menos conexiones extra al mismo servidor.\n- Cambiar la dirección de un canal conserva su icono."
 }
