@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "2.10.26",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.26.apk",
-  "sha256": "84120da5c7533f604bd0f6e6d6a47e06a535b2c997ce852eee9cb637b99ac114",
-  "size": 5348130,
-  "notes": "2.10.26:\n- Películas/Series: la carátula enfocada crece bastante más y se ve nítida.\n- La fila enfocada queda al centro y ya no sube ni baja al moverse.\n- Al bajar o subir, el selector cae en la carátula de la misma columna; al abrir Inicio cada fila empieza en la primera.\n- Carátulas sin huecos al recorrer Inicio.\n- La carga de Películas/Series sin la imagen del canal de fondo.\n- Ajuste para quitar «Recién agregadas» de Inicio.\n- Fuse: mini TV después de armar Inicio y carátulas con menos carga."
+  "versionCode": 132,
+  "versionName": "2.10.27",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.apk",
+  "sha256": "378b5599710aa3cdf88a27348ca58025ee526f473365a986759cb45b08e15bfd",
+  "size": 5331744,
+  "notes": "2.10.27:\n- Películas/Series: Inicio sin destacados ni «Recién agregadas».\n- Las filas ya no se sacuden al mover el selector: solo se corren, suave, al llegar al borde.\n- La carátula enfocada siempre encima de las vecinas; vuelve viajando a su lugar al salir de la ficha (también tras pasar por Relacionadas).\n- Fuse: texto de Películas del mismo tamaño que en la MIUIBOX.\n- Películas entra sin congelarse y sin esperar a servidores lentos; miniaturas en vez de huecos la primera vez.\n- Mini TV más liviana y rápida.\n- Fuse: arranque más suave (guía y verificación después, de a una).\n- Guía: se renueva cuando hace falta; al volver de Películas, la del canal en pantalla al instante."
 }
