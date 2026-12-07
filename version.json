@@ -1,8 +1,8 @@
 {
-  "versionCode": 128,
-  "versionName": "2.10.24",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.24.apk",
-  "sha256": "ca2456c6d93c894bb0f506a077802d75878f2137a89702fd3bc37e1e10341f45",
-  "size": 5315360,
-  "notes": "2.10.24:\n- Arranque mínimo en equipos con poca memoria (Fuse): primero canal y lista; lo demás entra de a uno.\n- Guía más liviana al arrancar y RAM más estable toda la sesión.\n- Interruptor para apagar todo el registro y monitoreo.\n- Películas/Series: Inicio desde lo guardado, más fluidez, mini que se reconecta sola si se congela y aviso del motivo si se cierra.\n- 403 a mitad de canal: reintento silencioso y menos conexiones extra al mismo servidor.\n- Cambiar la dirección de un canal conserva su icono."
+  "versionCode": 129,
+  "versionName": "2.10.25",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.25.apk",
+  "sha256": "e86865f67a30d6e77d87ba1f9efb09a68edefb0974c60534edc016750433e580",
+  "size": 5331745,
+  "notes": "2.10.25:\n- Películas/Series: Inicio sin cabecera ni título arriba; la carátula enfocada crece sobre las vecinas y al abrirla se agranda hacia la ficha.\n- Mini TV más fluida mientras se arma Inicio: si va lenta se reconecta sola.\n- Sin pantallas negras al entrar a Películas/Series ni al volver a TV en vivo (imagen del último cuadro o fondo de la carga)."
 }
