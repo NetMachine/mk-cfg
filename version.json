@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "2.10.25.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.25.1.apk",
-  "sha256": "8c9ff19be3e78bb14bcb01c6c08e25fb07f21a7162ee939876373e7946d51c05",
-  "size": 5331765,
-  "notes": "2.10.25.1:\n- TV en vivo: al entrar a Películas/Series se libera del todo el reproductor y al volver se crea uno nuevo (corrige que ningún canal diera imagen al volver).\n- Si un canal no responde en 8 s sin cargar nada, el reproductor se rehace solo.\n- Películas: de la ficha a la carga y al video con el mismo fondo, sin carátula grande ni negros.\n- Al volver a TV en vivo, sin el fondo degradado.\n- Mini TV: traspaso más limpio y con menos gasto."
+  "versionCode": 131,
+  "versionName": "2.10.26",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.26.apk",
+  "sha256": "84120da5c7533f604bd0f6e6d6a47e06a535b2c997ce852eee9cb637b99ac114",
+  "size": 5348130,
+  "notes": "2.10.26:\n- Películas/Series: la carátula enfocada crece bastante más y se ve nítida.\n- La fila enfocada queda al centro y ya no sube ni baja al moverse.\n- Al bajar o subir, el selector cae en la carátula de la misma columna; al abrir Inicio cada fila empieza en la primera.\n- Carátulas sin huecos al recorrer Inicio.\n- La carga de Películas/Series sin la imagen del canal de fondo.\n- Ajuste para quitar «Recién agregadas» de Inicio.\n- Fuse: mini TV después de armar Inicio y carátulas con menos carga."
 }
