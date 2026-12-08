@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "2.10.27.9",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.9.apk",
-  "sha256": "1dc655d8eae7a2bc34a56f85deac870a1811a1e82c75600bdb40012bb2b7fc29",
-  "size": 5397321,
-  "notes": "2.10.27.9:\n- Películas y Series más fluidas al navegar en Inicio.\n- Sin halo ni recuadro gris en la carátula enfocada.\n- Carátulas más livianas en ambos equipos.\n- Relacionadas listas al abrir la ficha.\n- Registro de cada congelado para seguir afinando."
+  "versionCode": 142,
+  "versionName": "2.10.27.10",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.10.apk",
+  "sha256": "ef9df5c982923f8d340dda51b19546cff1a3e61acd6a01abe0fbcd2acfb2cbc0",
+  "size": 5397314,
+  "notes": "2.10.27.10:\n- Seguir viendo, Top 10 y Te puede gustar apagados por defecto en Películas y Series.\n- Esos ajustes y el fondo dinámico también en Ajustes de Películas/Series.\n- Reparto abre sin congelarse.\n- Cambio de fila en Inicio más fluido.\n- Vuelta del video a la ficha más fluida."
 }
