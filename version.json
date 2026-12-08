@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
-  "versionName": "2.10.27.10",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.10.apk",
-  "sha256": "ef9df5c982923f8d340dda51b19546cff1a3e61acd6a01abe0fbcd2acfb2cbc0",
-  "size": 5397314,
-  "notes": "2.10.27.10:\n- Seguir viendo, Top 10 y Te puede gustar apagados por defecto en Películas y Series.\n- Esos ajustes y el fondo dinámico también en Ajustes de Películas/Series.\n- Reparto abre sin congelarse.\n- Cambio de fila en Inicio más fluido.\n- Vuelta del video a la ficha más fluida."
+  "versionCode": 143,
+  "versionName": "2.10.27.11",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.11.apk",
+  "sha256": "26e6e1cef597094b76c6e8ac53a2b6bccba9692dd4ecb936c11018791cac918f",
+  "size": 5397323,
+  "notes": "2.10.27.11:\n- Inicio más fluido al bajar por las filas.\n- Ver una película y volver a la ficha sin congelarse.\n- Menos memoria en Películas y Series.\n- Reparto se abre al instante.\n- La carátula vuelve a su lugar al volver de Relacionadas y de la ficha."
 }
