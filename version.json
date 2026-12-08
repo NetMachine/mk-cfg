@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "2.10.27.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.1.apk",
-  "sha256": "9c2d886be526f3d6ec271d158e282b5e534a49c140a0555b39c675e748d00e13",
-  "size": 5331746,
-  "notes": "2.10.27.1:\n- Películas/Series: Inicio ya no se rearma solo cada pocos segundos (menos tirones).\n- Fuse: nuevo «Perfil MIUIBOX» (encendido): menos hilos, cachés y fotos, como la MIUIBOX. Se cambia en Ajustes › Registro.\n- Mini TV: abre su conexión recién cuando TV en vivo soltó la suya (sin error 403).\n- Guía y verificación esperan mientras se usa el control.\n- Carátulas visibles primero; más miniaturas guardadas; un servidor lento ya no se descarta por una sola demora.\n- Si el canal de inicio ya no existe (404), pasa al siguiente sin esperar el logo.\n- Mis listas en la nube: se leen y guardan por partes (menos memoria)."
+  "versionCode": 134,
+  "versionName": "2.10.27.2",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.2.apk",
+  "sha256": "414dca247c7155d07b5cd0589d47e9a21f414410dc668ecf6825a494939b0f13",
+  "size": 5348136,
+  "notes": "2.10.27.2:\n- Películas/Series: Inicio se arma en un hilo propio y se guarda en el equipo; al entrar sale de lo guardado.\n- Primera vez: 3 categorías y el resto detrás.\n- Carátulas: siempre la miniatura primero; la nítida entra suave cuando el control se detiene.\n- Lo de fondo espera mientras usas el control.\n- Mini TV en Series: se reconecta sola en vez de cerrarse.\n- Fuse: primeros minutos tras actualizar en modo liviano.\n- Un servidor ya no se marca lento por dos fallas simultáneas."
 }
