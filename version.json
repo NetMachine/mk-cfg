@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "2.10.27.8",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.8.apk",
-  "sha256": "c9aeeeb1954c8ca7b51a3aedf51d46064e6d54b39749ed158f1b47a30dcb228e",
-  "size": 5380928,
-  "notes": "2.10.27.8:\n- Películas y Series: carátulas como en 2.10.27.5 para que abra en Android 6.\n- Nuevo ajuste «Fondo dinámico».\n- Reparto: «Cargando…» al instante y se abre cuando todo está listo.\n- Biografía del actor con la letra de la ficha.\n- Top 10 y «Te puede gustar» apagados por defecto."
+  "versionCode": 141,
+  "versionName": "2.10.27.9",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.9.apk",
+  "sha256": "1dc655d8eae7a2bc34a56f85deac870a1811a1e82c75600bdb40012bb2b7fc29",
+  "size": 5397321,
+  "notes": "2.10.27.9:\n- Películas y Series más fluidas al navegar en Inicio.\n- Sin halo ni recuadro gris en la carátula enfocada.\n- Carátulas más livianas en ambos equipos.\n- Relacionadas listas al abrir la ficha.\n- Registro de cada congelado para seguir afinando."
 }
