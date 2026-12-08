@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "2.10.27.2",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.2.apk",
-  "sha256": "414dca247c7155d07b5cd0589d47e9a21f414410dc668ecf6825a494939b0f13",
-  "size": 5348136,
-  "notes": "2.10.27.2:\n- Películas/Series: Inicio se arma en un hilo propio y se guarda en el equipo; al entrar sale de lo guardado.\n- Primera vez: 3 categorías y el resto detrás.\n- Carátulas: siempre la miniatura primero; la nítida entra suave cuando el control se detiene.\n- Lo de fondo espera mientras usas el control.\n- Mini TV en Series: se reconecta sola en vez de cerrarse.\n- Fuse: primeros minutos tras actualizar en modo liviano.\n- Un servidor ya no se marca lento por dos fallas simultáneas."
+  "versionCode": 135,
+  "versionName": "2.10.27.3",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.3.apk",
+  "sha256": "d5f457b252345a02f9a2b56129d3b54594c2a30b4b3d018e1b2da854aa5c0615",
+  "size": 5364548,
+  "notes": "2.10.27.3:\n- Películas/Series: todas las filas desde el principio, sin traba al bajar de la 3.ª a la 4.ª.\n- Filas dibujadas por adelantado (unas 40 abajo, todas las de arriba).\n- Pantalla de carga fija, con barra real y porcentaje.\n- Durante el logo se dejan listas en el equipo las carátulas de Películas y Series.\n- Carátulas vistas se guardan al instante.\n- Ficha: Relacionadas guardadas, botón Texto (3 tamaños).\n- RAM libre visible en Películas/Series.\n- Sin destello negro al cargar una película."
 }
