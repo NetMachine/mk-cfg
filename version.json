@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "2.10.27.6",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.6.apk",
-  "sha256": "cc6e6ff300fe883bc3ab4baa58dd06050772eaa68054994382e1c77764b2723d",
-  "size": 5380928,
-  "notes": "2.10.27.6:\n- Series: cada serie que aparece tiene una copia para reproducir; se prueban todos los servidores.\n- Servidores caídos o con error ya no dejan series sin copias.\n- Al reproducir y al cambiar de sección se suelta la memoria: sin congelados.\n- Inicio de Películas/Series armado en la pantalla de carga, más liviano.\n- Carátulas listas en disco; nítidas al soltar la tecla.\n- Sin filas especiales en Inicio."
+  "versionCode": 139,
+  "versionName": "2.10.27.7",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.7.apk",
+  "sha256": "031ea91c2cccb69ddc4b77cf16ef3076ab2e91219b4b07d295b4e8935d8b3835",
+  "size": 5380937,
+  "notes": "2.10.27.7:\n- Arreglo: Películas y Series se cerraban solas al entrar.\n- Series vuelve a mostrar las copias de todos los servidores."
 }
