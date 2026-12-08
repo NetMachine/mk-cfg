@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "2.10.27.7",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.7.apk",
-  "sha256": "031ea91c2cccb69ddc4b77cf16ef3076ab2e91219b4b07d295b4e8935d8b3835",
-  "size": 5380937,
-  "notes": "2.10.27.7:\n- Arreglo: Películas y Series se cerraban solas al entrar.\n- Series vuelve a mostrar las copias de todos los servidores."
+  "versionCode": 140,
+  "versionName": "2.10.27.8",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.8.apk",
+  "sha256": "c9aeeeb1954c8ca7b51a3aedf51d46064e6d54b39749ed158f1b47a30dcb228e",
+  "size": 5380928,
+  "notes": "2.10.27.8:\n- Películas y Series: carátulas como en 2.10.27.5 para que abra en Android 6.\n- Nuevo ajuste «Fondo dinámico».\n- Reparto: «Cargando…» al instante y se abre cuando todo está listo.\n- Biografía del actor con la letra de la ficha.\n- Top 10 y «Te puede gustar» apagados por defecto."
 }
