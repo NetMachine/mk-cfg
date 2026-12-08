@@ -1,8 +1,8 @@
 {
-  "versionCode": 136,
-  "versionName": "2.10.27.4",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.4.apk",
-  "sha256": "67e57aaa52700552263e0c69fc7f49c2b271e996dbf850f2af95851fef401001",
-  "size": 5364546,
-  "notes": "2.10.27.4:\n- Películas/Series: entrada sin esperar filas dibujadas y sin rearmar Inicio al entrar.\n- Series con todas sus filas desde la entrada.\n- Carátulas siempre puestas al bajar (miniatura de mejor calidad) y cambio a nítida suave.\n- Pantalla de carga de Películas/Series igual desde TV en vivo (logo fijo).\n- Carga del video en ventana propia contra el destello negro.\n- El logo principal se va cuando todo está listo; si algo falla, mensaje y OK para entrar."
+  "versionCode": 137,
+  "versionName": "2.10.27.5",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.5.apk",
+  "sha256": "1d2422401b868a40c2dee61dd8607ed71cbdc7462276ce2e7912694801566311",
+  "size": 5364555,
+  "notes": "2.10.27.5:\n- Películas: ya no se corta al bajar por las categorías.\n- Logo de carga de Películas/Series completo y del mismo tamaño desde el primer cuadro.\n- Catálogo armado durante el logo; nada pesado mientras navegas.\n- Carátulas de 40 filas listas en memoria desde la carga, sin basura al bajar.\n- Carátula nítida solo con el control quieto.\n- Especiales calculados en la pantalla de carga."
 }
