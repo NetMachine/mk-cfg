@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "2.10.27.18",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.18.apk",
-  "sha256": "3657e3b23bca3e47cfa65b4e6eb4c81b57438a828b5b1d70b33bc0e669a7457a",
-  "size": 5462849,
-  "notes": "2.10.27.18:\n- Inicio más fluido: la limpieza de memoria ya no ocurre mientras navegas.\n- Sin limpieza de memoria durante el video (menos tirones).\n- Al pasar el audio a inglés se encienden los subtítulos en español.\n- La ficha muestra la misma carátula que la tarjeta de Inicio.\n- El menú del reproductor no pierde el control del selector.\n- Fuentes › Cargar datos: revisa las fuentes pendientes sin cortar el video.\n- Título y descripción del episodio más cerca de las miniaturas."
+  "versionCode": 151,
+  "versionName": "2.10.27.19",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.19.apk",
+  "sha256": "15d952c11a7a69edf7e0162ba5a25a8d49722dbb17ecd9f04253f9c114290929",
+  "size": 5462863,
+  "notes": "2.10.27.19:\n- Subtítulos en español al pasar el audio a inglés también en películas.\n- Inicio más liviano mientras navegas.\n- Fuentes muestra si cada una está en línea o caída y su resolución real.\n- Una fuente que cierra el reproductor queda al final la próxima vez.\n- «Otras fuentes» solo muestra la misma película o serie.\n- Si el equipo se queda sin internet, espera la red y sigue en la misma fuente, con aviso en pantalla."
 }
