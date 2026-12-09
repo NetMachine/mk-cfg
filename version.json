@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "2.10.27.15",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.15.apk",
-  "sha256": "5f1b0adb5ecf42dabcc6ce977f7ea31f7a6e10ef005bb7a8cc72e2d2e783b88e",
-  "size": 5446466,
-  "notes": "2.10.27.15:\n- Episodios: al pulsar Ver se usan todas las copias de la serie, no solo una.\n- Ver más rápido: la vista del video ya está creada y la precarga en curso se aprovecha.\n- Películas: se preparan con el foco quieto en la tarjeta.\n- Memoria: recolección real solo con el video a pantalla completa o el control quieto.\n- Más datos en el registro para medir la memoria durante el video."
+  "versionCode": 148,
+  "versionName": "2.10.27.16",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.16.apk",
+  "sha256": "272ecd8991423122eabdbeabcd4a222655cf1f9571a5cb41647026e56a9ce542",
+  "size": 5446481,
+  "notes": "2.10.27.16:\n- Un video que falla en todas las fuentes ya no queda cargando: se detiene, avisa y vuelve a la ficha (también el siguiente episodio automático, que ahora usa todas las copias de la serie).\n- Ver más rápido: el reproductor ya está creado.\n- Carátulas ya vistas sin esperar al volver.\n- TV en vivo no lee la guía ni espera la nube mientras Películas/Series está abierta.\n- Volumen extra de películas: ahora también +16 y +20 dB.\n- Registro más claro para el diagnóstico."
 }
