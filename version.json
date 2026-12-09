@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "2.10.27.14",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.14.apk",
-  "sha256": "e3d43ca8b5499fe8ff2d50841acad109adf67d8fa9056598d5dc8c4997b4dee1",
-  "size": 5430096,
-  "notes": "2.10.27.14:\n- Bajar por Inicio con menos pausas: títulos limpios calculados una sola vez y medidos aparte.\n- Abrir un episodio sin quedarse esperando al disco.\n- Volver del video a la ficha sin congelarse.\n- Ficha sin pausas al mostrar el logo de la sección.\n- Menos memoria: solo la ficha actual y la anterior quedan guardadas.\n- Películas y Series se preparan en segundo plano al entrar."
+  "versionCode": 147,
+  "versionName": "2.10.27.15",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.15.apk",
+  "sha256": "5f1b0adb5ecf42dabcc6ce977f7ea31f7a6e10ef005bb7a8cc72e2d2e783b88e",
+  "size": 5446466,
+  "notes": "2.10.27.15:\n- Episodios: al pulsar Ver se usan todas las copias de la serie, no solo una.\n- Ver más rápido: la vista del video ya está creada y la precarga en curso se aprovecha.\n- Películas: se preparan con el foco quieto en la tarjeta.\n- Memoria: recolección real solo con el video a pantalla completa o el control quieto.\n- Más datos en el registro para medir la memoria durante el video."
 }
