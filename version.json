@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "2.10.27.17",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.17.apk",
-  "sha256": "1e458610ccb67f81ef3f23cb4acf6b5449781547297680fc5590887f212af261",
-  "size": 5462853,
-  "notes": "2.10.27.17:\n- Atrás desde la ficha (después de ver un video) vuelve a Inicio con un solo toque.\n- Al pulsar Ver se libera memoria antes de preparar el video.\n- Ver más suave: textos preparados de antemano.\n- Carátulas guardadas apenas cargan: al volver aparecen al instante.\n- Inicio no lee del disco mientras se navega.\n- Registro de cuadros por segundo en Inicio para el diagnóstico."
+  "versionCode": 150,
+  "versionName": "2.10.27.18",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.18.apk",
+  "sha256": "3657e3b23bca3e47cfa65b4e6eb4c81b57438a828b5b1d70b33bc0e669a7457a",
+  "size": 5462849,
+  "notes": "2.10.27.18:\n- Inicio más fluido: la limpieza de memoria ya no ocurre mientras navegas.\n- Sin limpieza de memoria durante el video (menos tirones).\n- Al pasar el audio a inglés se encienden los subtítulos en español.\n- La ficha muestra la misma carátula que la tarjeta de Inicio.\n- El menú del reproductor no pierde el control del selector.\n- Fuentes › Cargar datos: revisa las fuentes pendientes sin cortar el video.\n- Título y descripción del episodio más cerca de las miniaturas."
 }
