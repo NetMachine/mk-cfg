@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "2.10.27.20",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.20.apk",
-  "sha256": "b1c74618b450d5afbd0acfebb4993894be60dd81a0c0e7145835b999254362d2",
-  "size": 5462860,
-  "notes": "2.10.27.20:\n- Servidores que rechazan la fuente quedan al final de la lista de fuentes (no se quitan).\n- Menos pausas al cambiar entre Películas y Series y al pulsar Ver.\n- Gestión de listas: botón para igualar las listas activas con el otro equipo."
+  "versionCode": 153,
+  "versionName": "2.11.1",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.1.apk",
+  "sha256": "2ab85e4604de5a0f3c7965e2a378523ed8ee52351c2a493ae73a1033572643ef",
+  "size": 5479221,
+  "notes": "2.11.1:\n- Atrás al volver del video a la ficha ya no se pierde.\n- Navegación más fluida en Inicio (menos pausas al bajar filas, al cambiar de fuente y al abrir la ficha).\n- Series y películas con audio en otro idioma: subtítulos en español automáticos."
 }
