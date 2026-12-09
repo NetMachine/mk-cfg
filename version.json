@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "2.10.27.13",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.13.apk",
-  "sha256": "aae83ea9dd851c2d4894f19d27b536f3d37651672a2919596eca6ef739ec14aa",
-  "size": 5430091,
-  "notes": "2.10.27.13:\n- Carátulas de Inicio sin tarjetas vacías aunque un servidor de imágenes vaya lento.\n- Carátulas chicas desde TMDB, del tamaño de la tarjeta.\n- Inicio más liviano: arma unas 20 filas y suma el resto al acercarse.\n- Menos trabajo y memoria al bajar por Inicio.\n- Volver del video a la ficha sin rearmarla.\n- Si una fuente no responde, pasa sola a la siguiente.\n- Episodios: pistas preparadas antes de pulsar Ver."
+  "versionCode": 146,
+  "versionName": "2.10.27.14",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.14.apk",
+  "sha256": "e3d43ca8b5499fe8ff2d50841acad109adf67d8fa9056598d5dc8c4997b4dee1",
+  "size": 5430096,
+  "notes": "2.10.27.14:\n- Bajar por Inicio con menos pausas: títulos limpios calculados una sola vez y medidos aparte.\n- Abrir un episodio sin quedarse esperando al disco.\n- Volver del video a la ficha sin congelarse.\n- Ficha sin pausas al mostrar el logo de la sección.\n- Menos memoria: solo la ficha actual y la anterior quedan guardadas.\n- Películas y Series se preparan en segundo plano al entrar."
 }
