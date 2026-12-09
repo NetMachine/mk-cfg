@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "2.10.27.19",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.19.apk",
-  "sha256": "15d952c11a7a69edf7e0162ba5a25a8d49722dbb17ecd9f04253f9c114290929",
-  "size": 5462863,
-  "notes": "2.10.27.19:\n- Subtítulos en español al pasar el audio a inglés también en películas.\n- Inicio más liviano mientras navegas.\n- Fuentes muestra si cada una está en línea o caída y su resolución real.\n- Una fuente que cierra el reproductor queda al final la próxima vez.\n- «Otras fuentes» solo muestra la misma película o serie.\n- Si el equipo se queda sin internet, espera la red y sigue en la misma fuente, con aviso en pantalla."
+  "versionCode": 152,
+  "versionName": "2.10.27.20",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.10.27.20.apk",
+  "sha256": "b1c74618b450d5afbd0acfebb4993894be60dd81a0c0e7145835b999254362d2",
+  "size": 5462860,
+  "notes": "2.10.27.20:\n- Servidores que rechazan la fuente quedan al final de la lista de fuentes (no se quitan).\n- Menos pausas al cambiar entre Películas y Series y al pulsar Ver.\n- Gestión de listas: botón para igualar las listas activas con el otro equipo."
 }
