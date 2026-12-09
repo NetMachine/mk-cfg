@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "kind": "lists-state",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 310000,
+ "alg": "AES-256-GCM",
+ "salt": "iCYuKVwUH12jOKqYizpIcw==",
+ "iv": "B8Yh6HQ1\/UtkxILv",
+ "ct": "SWRgxNuxiQk82iz6byV804GQtbadLhdAmo\/jK\/X+QaTm+5wjJc\/cyJPCRmXgAqx69Sve0PAtd2NjexkaJH40qPUgj\/cwp5zb9BnY2j\/mnHX9VqYtXbCgxzuLsoXaTzR3uWcmUkaE0HPgl5qBKhc31J0ZxLjR6dppxx0RecC3g8jXoEeDjeKEWf3\/P14Wx8zTQGEuHB4OtgZ6F32mJ+d5vVxt\/M7z7g4D\/KcKsZg85q3\/QaNOijnRb7Sx6o7Mff26Mg3UV72WdLHJ9+6auMdAyJW7Xi8nSjmj0NW5nqMF9VkjpTpuZJeyzqFoJpWqdnjDlqIjVYBxXcpUkYKYi7SxBAkQOJ2PsKSz92HgQmPjswUaIiVwEYDaHsIJGjQDbiejVBLCj9LcfbilINxwPD\/UySH7rs2Oxawyx3P337fIH2793mZLKykasGW9CXvuQAw0hCwn+IsexyIbHBfcwrtCMARwOxa6cNU="
+}
