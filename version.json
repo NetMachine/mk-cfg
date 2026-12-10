@@ -1,8 +1,8 @@
 {
-  "versionCode": 159,
-  "versionName": "2.11.7",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.7.apk",
-  "sha256": "c5f213b420f11f0e709c80281b9d88600aae128bfe2c43caf7656d43f9cba564",
-  "size": 5479227,
-  "notes": "2.11.7:\n- Bajar fila por fila con pulsaciones rápidas se ve más parejo.\n- La primera vez que pulsas Ver la pantalla negra dura menos.\n- Los catálogos se actualizan igual, pero gastando menos memoria.\n- Con el monitor de rendimiento apagado ya no se mide nada en Películas y Series."
+  "versionCode": 160,
+  "versionName": "2.11.8",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.8.apk",
+  "sha256": "9068ce337dfb61b2edf4b2f26ab2b2d2440ca2c88fafeced6dedd64a7dc70d6a",
+  "size": 5479236,
+  "notes": "2.11.8:\n- En Inicio de Películas y Series la carátula queda fija: ya no cambia a nítida al detenerte.\n- Si un servidor rechaza la cuenta, no se insiste en la misma fuente y el aviso sale antes.\n- Las miniaturas reutilizan memoria: menos pausas al bajar."
 }
