@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "2.11.4",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.4.apk",
-  "sha256": "07122136101c9e155b54f2e6ce38388f3d1e0a42605b468359767f2997beba57",
-  "size": 5479247,
-  "notes": "2.11.4:\n- Navegar más fluido: lo de fondo espera a que sueltes el control.\n- Atrás en una ficha de Relacionadas vuelve a Relacionadas, también después de ver un video.\n- Fichas y vuelta a Inicio más rápidas.\n- Volumen extra hasta +30 dB."
+  "versionCode": 157,
+  "versionName": "2.11.5",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.5.apk",
+  "sha256": "538443ad62434c720b89502b448a9e3673c343ad018338c8fd72cc89a0f40c26",
+  "size": 5479242,
+  "notes": "2.11.5:\n- Sin parpadeos negros mientras carga la película.\n- Al bajar con la flecha mantenida las carátulas se siguen viendo.\n- Navegación más pareja: lo de fondo sale de a poco al soltar el control."
 }
