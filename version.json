@@ -1,8 +1,8 @@
 {
-  "versionCode": 161,
-  "versionName": "2.11.9",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.9.apk",
-  "sha256": "719cb195aea04ef0d4b0f85e4fe6f47b5a1b9d964093aaa78b48b98fc7233e13",
-  "size": 5479237,
-  "notes": "2.11.9:\n- En Inicio de Películas y Series, las carátulas ya guardadas se leen una sola vez: menos memoria y menos pausas al bajar."
+  "versionCode": 162,
+  "versionName": "2.11.10",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.10.apk",
+  "sha256": "a33ddca71e0afe1e9a7f399c7a6ba7f8a63a9f86b0dc39be678a7a10bf2cd6ff",
+  "size": 5495601,
+  "notes": "2.11.10:\n- Al pasar de Películas a Series, las miniaturas se reutilizan: menos pausas.\n- Series ya no se traba unos segundos al aparecer."
 }
