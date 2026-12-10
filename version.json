@@ -1,8 +1,8 @@
 {
-  "versionCode": 154,
-  "versionName": "2.11.2",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.2.apk",
-  "sha256": "0c7ff18e26f79d069b2c63a94192f6c6af2b829a537877bdba87dc4e99e1f2d7",
-  "size": 5479230,
-  "notes": "2.11.2:\n- Inicio más liviano al navegar: filas lejanas como imagen, avance parejo al mantener la flecha.\n- De la ficha a «Leyendo archivo» con transición suave y sin pantalla negra.\n- Ver arranca más rápido (preferencias cargadas antes)."
+  "versionCode": 155,
+  "versionName": "2.11.3",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.3.apk",
+  "sha256": "9abd07c50dd13c2fd3e434e6e6093e6e581b75eace1eb898c2361fbde5982d24",
+  "size": 5479227,
+  "notes": "2.11.3:\n- Inicio sin filas como imagen (trababa la ficha y Ver).\n- Memoria más estable al navegar: las carátulas reutilizan su espacio.\n- Sin pantalla negra al abrir un video desde Inicio o la mini, al cambiar de fuente o de episodio."
 }
