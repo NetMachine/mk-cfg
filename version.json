@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "2.11.5",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.5.apk",
-  "sha256": "538443ad62434c720b89502b448a9e3673c343ad018338c8fd72cc89a0f40c26",
-  "size": 5479242,
-  "notes": "2.11.5:\n- Sin parpadeos negros mientras carga la película.\n- Al bajar con la flecha mantenida las carátulas se siguen viendo.\n- Navegación más pareja: lo de fondo sale de a poco al soltar el control."
+  "versionCode": 158,
+  "versionName": "2.11.6",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.6.apk",
+  "sha256": "c852a643d1d7b5cd7536b29f4e8a84f8484c82e870cab3baf6dffc73b9bafe82",
+  "size": 5479246,
+  "notes": "2.11.6:\n- Navegación más fluida en Películas y Series: menos trabajo de medición y de fondo mientras se usa el control.\n- Las carátulas se reutilizan mejor al bajar con la flecha mantenida."
 }
