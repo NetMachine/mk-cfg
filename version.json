@@ -1,8 +1,8 @@
 {
-  "versionCode": 162,
-  "versionName": "2.11.10",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.10.apk",
-  "sha256": "a33ddca71e0afe1e9a7f399c7a6ba7f8a63a9f86b0dc39be678a7a10bf2cd6ff",
-  "size": 5495601,
-  "notes": "2.11.10:\n- Al pasar de Películas a Series, las miniaturas se reutilizan: menos pausas.\n- Series ya no se traba unos segundos al aparecer."
+  "versionCode": 163,
+  "versionName": "2.11.11",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.11.apk",
+  "sha256": "7e01bd38632334c221c82d3fc8f9008ffa5955e8aeb3b02fab9c7630f1905cdd",
+  "size": 5495614,
+  "notes": "2.11.11:\n- Si un canal en vivo corta la transmisión, vuelve solo.\n- Al bajar en Películas y Series, el selector se queda en la misma columna.\n- La primera entrada a Películas ya no espera de más."
 }
