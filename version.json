@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "2.11.1",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.1.apk",
-  "sha256": "2ab85e4604de5a0f3c7965e2a378523ed8ee52351c2a493ae73a1033572643ef",
-  "size": 5479221,
-  "notes": "2.11.1:\n- Atrás al volver del video a la ficha ya no se pierde.\n- Navegación más fluida en Inicio (menos pausas al bajar filas, al cambiar de fuente y al abrir la ficha).\n- Series y películas con audio en otro idioma: subtítulos en español automáticos."
+  "versionCode": 154,
+  "versionName": "2.11.2",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.2.apk",
+  "sha256": "0c7ff18e26f79d069b2c63a94192f6c6af2b829a537877bdba87dc4e99e1f2d7",
+  "size": 5479230,
+  "notes": "2.11.2:\n- Inicio más liviano al navegar: filas lejanas como imagen, avance parejo al mantener la flecha.\n- De la ficha a «Leyendo archivo» con transición suave y sin pantalla negra.\n- Ver arranca más rápido (preferencias cargadas antes)."
 }
