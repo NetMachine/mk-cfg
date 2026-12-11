@@ -1,8 +1,8 @@
 {
-  "versionCode": 173,
-  "versionName": "2.11.21",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.21.apk",
-  "sha256": "0b1805ae7dc197c6b2a4cf1420dd62fb78877ad50017d05d859decd8bbcee5cb",
-  "size": 5528413,
-  "notes": "2.11.21:\n- Al empezar un video: fundido a negro y luego fundido al video (el pestañeo queda tapado).\n- Relacionadas → ficha: la carátula que viaja es la misma imagen nítida de la ficha.\n- Volver a Relacionadas: la carátula ya no desaparece antes de volver a su lugar.\n- Volver a Relacionadas sin recalcular la fila (menos tirones).\n- Menos basura de imágenes al navegar."
+  "versionCode": 174,
+  "versionName": "2.11.22",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.22.apk",
+  "sha256": "5c60fb4540fe1a9c00f6e953a4ac546919753a76a23f881b66fbbe8224a807e4",
+  "size": 5528428,
+  "notes": "2.11.22:\n- Ver: la pantalla pasa a negro antes de cualquier cambio y se funde sola al video (arregla el video negro con audio).\n- Relacionadas → ficha: carátula sin deformarse y sin «Cargando…» parpadeando.\n- Volver a Relacionadas: viaja la carátula misma, sin dejar copia.\n- Animaciones sin trabajo de fondo (60 cps).\n- Revierte el cambio de memoria que bajó los cps."
 }
