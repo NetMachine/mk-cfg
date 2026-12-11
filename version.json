@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "2.11.18",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.18.apk",
-  "sha256": "184313271cfbdcda9bfba40b83cd82e209b759c7c2f2838bd2fd9aeb25b2cd2e",
-  "size": 5528378,
-  "notes": "2.11.18:\n- Nuevas filas en Inicio: géneros, estrenos del año, mejor valoradas, décadas y combinaciones; las categorías con muy pocas películas se juntan con otra más grande.\n- Nombres de las filas en mayúsculas y un poco más grandes.\n- Carátula de la ficha un poco más grande.\n- De Relacionadas a la ficha: la carátula crece un poco, sin deformarse, y viaja fluida.\n- Menos pantalla negra al empezar un video y navegación más fluida."
+  "versionCode": 171,
+  "versionName": "2.11.19",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.19.apk",
+  "sha256": "8d57b71db472e6bf2e64a1b2d86853343584f9e27ea7a9b0b77deb3b13045534",
+  "size": 5528372,
+  "notes": "2.11.19:\n- Sin pestañeo negro al empezar un video.\n- De Relacionadas a la ficha: la carátula viaja como desde Inicio.\n- Ficha: la información baja un poco.\n- Las filas nuevas de Inicio aparecen aunque el catálogo ya esté guardado.\n- Las carátulas de cada fila cambian de orden en cada entrada (menos Top 10, Seguir viendo y Mi lista).\n- Fuera de Inicio los títulos sin nombre ni carátula."
 }
