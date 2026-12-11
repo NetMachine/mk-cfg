@@ -1,8 +1,8 @@
 {
-  "versionCode": 167,
-  "versionName": "2.11.15",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.15.apk",
-  "sha256": "94d2e45ad925ed266459861664590a12facc8e579f4a1dad65aab64076a01b56",
-  "size": 5495621,
-  "notes": "2.11.15:\n- El video aparece recién cuando la pantalla de carga ya está a la vista (contra el parpadeo negro).\n- Carátulas reutilizadas al navegar en Películas y Series (más fluido)."
+  "versionCode": 168,
+  "versionName": "2.11.16",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.16.apk",
+  "sha256": "fc209c7edf4007209743df050646fc4831abcbff23af5a4119cbb44c0f53480c",
+  "size": 5495607,
+  "notes": "2.11.16:\n- La pantalla de carga del video ya no se pone negra antes de tener sus imágenes.\n- Al abrir una relacionada, sin textos de la ficha anterior encima.\n- Menos memoria por pulsación al navegar en Películas y Series."
 }
