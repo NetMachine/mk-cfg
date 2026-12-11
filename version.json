@@ -1,8 +1,8 @@
 {
-  "versionCode": 169,
-  "versionName": "2.11.17",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.17.apk",
-  "sha256": "49f47d0e949b0b57c1c0a4ca6b94e60a8aa301e14f4a2e58d8f273db89fe3d70",
-  "size": 5511987,
-  "notes": "2.11.17:\n- Al pulsar Ver, la foto de la ficha tapa todo hasta que aparece la pantalla de carga (contra el parpadeo negro).\n- De Relacionadas a otra ficha: la carátula crece, se queda y viaja a su lugar, igual que desde Inicio.\n- Fichas de Relacionadas más rápidas: se preparan mientras la miras.\n- Navegación más fluida en Inicio de Películas y Series."
+  "versionCode": 170,
+  "versionName": "2.11.18",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.18.apk",
+  "sha256": "184313271cfbdcda9bfba40b83cd82e209b759c7c2f2838bd2fd9aeb25b2cd2e",
+  "size": 5528378,
+  "notes": "2.11.18:\n- Nuevas filas en Inicio: géneros, estrenos del año, mejor valoradas, décadas y combinaciones; las categorías con muy pocas películas se juntan con otra más grande.\n- Nombres de las filas en mayúsculas y un poco más grandes.\n- Carátula de la ficha un poco más grande.\n- De Relacionadas a la ficha: la carátula crece un poco, sin deformarse, y viaja fluida.\n- Menos pantalla negra al empezar un video y navegación más fluida."
 }
