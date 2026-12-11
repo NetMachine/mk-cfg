@@ -1,8 +1,8 @@
 {
-  "versionCode": 171,
-  "versionName": "2.11.19",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.19.apk",
-  "sha256": "8d57b71db472e6bf2e64a1b2d86853343584f9e27ea7a9b0b77deb3b13045534",
-  "size": 5528372,
-  "notes": "2.11.19:\n- Sin pestañeo negro al empezar un video.\n- De Relacionadas a la ficha: la carátula viaja como desde Inicio.\n- Ficha: la información baja un poco.\n- Las filas nuevas de Inicio aparecen aunque el catálogo ya esté guardado.\n- Las carátulas de cada fila cambian de orden en cada entrada (menos Top 10, Seguir viendo y Mi lista).\n- Fuera de Inicio los títulos sin nombre ni carátula."
+  "versionCode": 172,
+  "versionName": "2.11.20",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.20.apk",
+  "sha256": "93dfc6623988b0aba78118048984756b000e12fb1db64760ceb1a7d33f7427fc",
+  "size": 5528434,
+  "notes": "2.11.20:\n- Al salir de Películas/Series la app ya no se reinicia.\n- Menos pestañeo negro al empezar un video.\n- Ficha: carátula más abajo y título alineado con ella.\n- «Buscando la mejor versión…» desde que se abre la ficha, revisando 2 fuentes a la vez.\n- Relacionadas: vuelve la transición anterior y sin carátula duplicada al volver.\n- Sin filas chicas (menos de 6) en Inicio.\n- Las filas nuevas por género terminan de armarse."
 }
