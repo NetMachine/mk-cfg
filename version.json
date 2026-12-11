@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "2.11.16",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.16.apk",
-  "sha256": "fc209c7edf4007209743df050646fc4831abcbff23af5a4119cbb44c0f53480c",
-  "size": 5495607,
-  "notes": "2.11.16:\n- La pantalla de carga del video ya no se pone negra antes de tener sus imágenes.\n- Al abrir una relacionada, sin textos de la ficha anterior encima.\n- Menos memoria por pulsación al navegar en Películas y Series."
+  "versionCode": 169,
+  "versionName": "2.11.17",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.17.apk",
+  "sha256": "49f47d0e949b0b57c1c0a4ca6b94e60a8aa301e14f4a2e58d8f273db89fe3d70",
+  "size": 5511987,
+  "notes": "2.11.17:\n- Al pulsar Ver, la foto de la ficha tapa todo hasta que aparece la pantalla de carga (contra el parpadeo negro).\n- De Relacionadas a otra ficha: la carátula crece, se queda y viaja a su lugar, igual que desde Inicio.\n- Fichas de Relacionadas más rápidas: se preparan mientras la miras.\n- Navegación más fluida en Inicio de Películas y Series."
 }
