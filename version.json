@@ -1,8 +1,8 @@
 {
-  "versionCode": 164,
-  "versionName": "2.11.12",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.12.apk",
-  "sha256": "06ce3bc9ecd563f5e709e3ab5d659784d38f82f0259fbf19d0da21ee7cbd88b6",
-  "size": 5495611,
-  "notes": "2.11.12:\n- Películas y Series ya no se congelan al entrar (se quitó la medición de la 2.11.11).\n- Menos trabajo al pasar por las carátulas: la precarga ya no relee 516 KB cada vez.\n- Medición del parpadeo del fondo en Relacionadas."
+  "versionCode": 165,
+  "versionName": "2.11.13",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.13.apk",
+  "sha256": "8832044550b63e732fdbb11e493812699557af09491d5e33051510ab55587dcb",
+  "size": 5495605,
+  "notes": "2.11.13:\n- Al pulsar Ver, la pantalla queda tapada antes (sin el parpadeo corto).\n- La vuelta a TV en vivo ya no se traba un segundo.\n- Medición de la memoria de las carátulas."
 }
