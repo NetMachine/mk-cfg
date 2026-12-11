@@ -1,8 +1,8 @@
 {
-  "versionCode": 175,
-  "versionName": "2.11.23",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.23.apk",
-  "sha256": "f1743ea902411750d7963c53420058ceea5bf41645ab966594f6119d4d5996d3",
-  "size": 5528431,
-  "notes": "2.11.23:\n- Ver: sin telón negro (arregla el video negro con audio).\n- Relacionadas → ficha rehecho: nada desaparece, la carátula crece y viaja mientras la info se funde.\n- Sin ruido de líneas en la carátula.\n- Marco del selector se desvanece al OK y vuelve con fundido.\n- Inicio: ya se puede bajar a todas las categorías y saltar desde la tira."
+  "versionCode": 176,
+  "versionName": "2.11.24",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.24.apk",
+  "sha256": "aeed9463dfa2f1d0ef46b9b0523af4ace3a5801d9c7e3471329171ce4850a1dd",
+  "size": 5528421,
+  "notes": "2.11.24:\n- Relacionadas ↔ ficha mucho más rápido.\n- Sin distorsión en las carátulas de la ficha y Relacionadas.\n- Fundido limpio de la carga al video.\n- Menos basura en memoria: más cps en Inicio (sobre todo Series)."
 }
