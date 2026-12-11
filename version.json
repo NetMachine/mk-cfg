@@ -1,8 +1,8 @@
 {
-  "versionCode": 176,
-  "versionName": "2.11.24",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.24.apk",
-  "sha256": "aeed9463dfa2f1d0ef46b9b0523af4ace3a5801d9c7e3471329171ce4850a1dd",
-  "size": 5528421,
-  "notes": "2.11.24:\n- Relacionadas ↔ ficha mucho más rápido.\n- Sin distorsión en las carátulas de la ficha y Relacionadas.\n- Fundido limpio de la carga al video.\n- Menos basura en memoria: más cps en Inicio (sobre todo Series)."
+  "versionCode": 177,
+  "versionName": "2.11.25",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.25.apk",
+  "sha256": "58a2c8145658163d3a3cacf1bb214c074c3d84fd6adae4edb7d3a98dff598697",
+  "size": 5528415,
+  "notes": "2.11.25:\n- Relacionadas ↔ ficha: la carátula viaja al mismo tiempo que entra o se va la ficha.\n- Ver: botones, reparto y mejor versión se desvanecen juntos.\n- Carga → película sin fundido.\n- Menú rápido de la carátula: «Ver toda la categoría»."
 }
