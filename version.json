@@ -1,8 +1,8 @@
 {
-  "versionCode": 174,
-  "versionName": "2.11.22",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.22.apk",
-  "sha256": "5c60fb4540fe1a9c00f6e953a4ac546919753a76a23f881b66fbbe8224a807e4",
-  "size": 5528428,
-  "notes": "2.11.22:\n- Ver: la pantalla pasa a negro antes de cualquier cambio y se funde sola al video (arregla el video negro con audio).\n- Relacionadas → ficha: carátula sin deformarse y sin «Cargando…» parpadeando.\n- Volver a Relacionadas: viaja la carátula misma, sin dejar copia.\n- Animaciones sin trabajo de fondo (60 cps).\n- Revierte el cambio de memoria que bajó los cps."
+  "versionCode": 175,
+  "versionName": "2.11.23",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.23.apk",
+  "sha256": "f1743ea902411750d7963c53420058ceea5bf41645ab966594f6119d4d5996d3",
+  "size": 5528431,
+  "notes": "2.11.23:\n- Ver: sin telón negro (arregla el video negro con audio).\n- Relacionadas → ficha rehecho: nada desaparece, la carátula crece y viaja mientras la info se funde.\n- Sin ruido de líneas en la carátula.\n- Marco del selector se desvanece al OK y vuelve con fundido.\n- Inicio: ya se puede bajar a todas las categorías y saltar desde la tira."
 }
