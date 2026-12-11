@@ -1,8 +1,8 @@
 {
-  "versionCode": 177,
-  "versionName": "2.11.25",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.25.apk",
-  "sha256": "58a2c8145658163d3a3cacf1bb214c074c3d84fd6adae4edb7d3a98dff598697",
-  "size": 5528415,
-  "notes": "2.11.25:\n- Relacionadas ↔ ficha: la carátula viaja al mismo tiempo que entra o se va la ficha.\n- Ver: botones, reparto y mejor versión se desvanecen juntos.\n- Carga → película sin fundido.\n- Menú rápido de la carátula: «Ver toda la categoría»."
+  "versionCode": 178,
+  "versionName": "2.11.26",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.26.apk",
+  "sha256": "dda0399226c25c0943805172a0c4ff33ce77b3401275e5b640dd29815cd89ef0",
+  "size": 5544817,
+  "notes": "2.11.26:\n- Relacionadas: la carátula usa la misma imagen de la tarjeta (sin líneas, menos memoria).\n- Ver en Películas: misma carga que Series.\n- Menú del reproductor más liviano.\n- Series: ▼ baja a los episodios y ◀ ▶ los recorren.\n- Menos trabajo de fondo mientras navegas."
 }
