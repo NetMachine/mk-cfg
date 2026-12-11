@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "2.11.20",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.20.apk",
-  "sha256": "93dfc6623988b0aba78118048984756b000e12fb1db64760ceb1a7d33f7427fc",
-  "size": 5528434,
-  "notes": "2.11.20:\n- Al salir de Películas/Series la app ya no se reinicia.\n- Menos pestañeo negro al empezar un video.\n- Ficha: carátula más abajo y título alineado con ella.\n- «Buscando la mejor versión…» desde que se abre la ficha, revisando 2 fuentes a la vez.\n- Relacionadas: vuelve la transición anterior y sin carátula duplicada al volver.\n- Sin filas chicas (menos de 6) en Inicio.\n- Las filas nuevas por género terminan de armarse."
+  "versionCode": 173,
+  "versionName": "2.11.21",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.21.apk",
+  "sha256": "0b1805ae7dc197c6b2a4cf1420dd62fb78877ad50017d05d859decd8bbcee5cb",
+  "size": 5528413,
+  "notes": "2.11.21:\n- Al empezar un video: fundido a negro y luego fundido al video (el pestañeo queda tapado).\n- Relacionadas → ficha: la carátula que viaja es la misma imagen nítida de la ficha.\n- Volver a Relacionadas: la carátula ya no desaparece antes de volver a su lugar.\n- Volver a Relacionadas sin recalcular la fila (menos tirones).\n- Menos basura de imágenes al navegar."
 }
