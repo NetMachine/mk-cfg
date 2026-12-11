@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "2.11.14",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.14.apk",
-  "sha256": "ec594b9bdb24e0037b82f614a0f1d40aa87ad87c1ccf982fff07a397e5bd3c8a",
-  "size": 5495617,
-  "notes": "2.11.14:\n- Sin el parpadeo negro la primera vez que se reproduce una película.\n- Carátulas reutilizadas al navegar (menos pausas)."
+  "versionCode": 167,
+  "versionName": "2.11.15",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.15.apk",
+  "sha256": "94d2e45ad925ed266459861664590a12facc8e579f4a1dad65aab64076a01b56",
+  "size": 5495621,
+  "notes": "2.11.15:\n- El video aparece recién cuando la pantalla de carga ya está a la vista (contra el parpadeo negro).\n- Carátulas reutilizadas al navegar en Películas y Series (más fluido)."
 }
