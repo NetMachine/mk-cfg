@@ -1,8 +1,8 @@
 {
-  "versionCode": 165,
-  "versionName": "2.11.13",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.13.apk",
-  "sha256": "8832044550b63e732fdbb11e493812699557af09491d5e33051510ab55587dcb",
-  "size": 5495605,
-  "notes": "2.11.13:\n- Al pulsar Ver, la pantalla queda tapada antes (sin el parpadeo corto).\n- La vuelta a TV en vivo ya no se traba un segundo.\n- Medición de la memoria de las carátulas."
+  "versionCode": 166,
+  "versionName": "2.11.14",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.14.apk",
+  "sha256": "ec594b9bdb24e0037b82f614a0f1d40aa87ad87c1ccf982fff07a397e5bd3c8a",
+  "size": 5495617,
+  "notes": "2.11.14:\n- Sin el parpadeo negro la primera vez que se reproduce una película.\n- Carátulas reutilizadas al navegar (menos pausas)."
 }
