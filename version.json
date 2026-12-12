@@ -1,8 +1,8 @@
 {
-  "versionCode": 178,
-  "versionName": "2.11.26",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.26.apk",
-  "sha256": "dda0399226c25c0943805172a0c4ff33ce77b3401275e5b640dd29815cd89ef0",
-  "size": 5544817,
-  "notes": "2.11.26:\n- Relacionadas: la carátula usa la misma imagen de la tarjeta (sin líneas, menos memoria).\n- Ver en Películas: misma carga que Series.\n- Menú del reproductor más liviano.\n- Series: ▼ baja a los episodios y ◀ ▶ los recorren.\n- Menos trabajo de fondo mientras navegas."
+  "versionCode": 179,
+  "versionName": "2.11.27",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.27.apk",
+  "sha256": "c54c60bef2359b4145bb2c7b19618a5bbdcb42b24aeffadd3cb5d03658c056bd",
+  "size": 5544806,
+  "notes": "2.11.27:\n- Relacionadas: la carátula se copia de la imagen que muestra la tarjeta (sin líneas).\n- Volver a Relacionadas: viaja solo la carátula, sin copia fija.\n- Mejor versión: más rápida, muestra resolución o caída de cada fuente; la mejor resolución pesa más.\n- Inicio no se rearma mientras navegas."
 }
