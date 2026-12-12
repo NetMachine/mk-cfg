@@ -1,8 +1,8 @@
 {
-  "versionCode": 181,
-  "versionName": "2.11.29",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.29.apk",
-  "sha256": "5813f76b742b46eb39030d5acf22cfae4bb1b1756943d51565c234cc0c15fd69",
-  "size": 5544818,
-  "notes": "2.11.29:\n- Mejor versión: prioridad 1080p; avisa si hay 4K en Copias.\n- Si una fuente suena sin imagen, pasa sola a otra.\n- Grilla de categoría: entrada animada y carátulas grandes centradas.\n- Carátula de la ficha ya no desaparece al volver de Reparto."
+  "versionCode": 182,
+  "versionName": "2.11.30",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.30.apk",
+  "sha256": "1dccd5906f3537a7cf5123c12601c5f71413c6e87947b26528b1d6443fbc94f4",
+  "size": 5544809,
+  "notes": "2.11.30:\n- Al reproducir se detiene el trabajo de fondo de Películas/Series.\n- Volver de la ficha a Inicio: la carátula vuelve a su lugar.\n- Botones de la ficha sin parpadeo al pulsar Ver.\n- Carátulas nítidas antes al soltar; ficha precargada antes.\n- Relacionadas: viaje de la carátula más fluido; más grandes sin descripción.\n- Inicio no se rearma al entrar."
 }
