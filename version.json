@@ -1,8 +1,8 @@
 {
-  "versionCode": 180,
-  "versionName": "2.11.28",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.28.apk",
-  "sha256": "14050329b213570ff266e1d0ccaf4a05da4b9a789f264728cc7b76243c4cbef5",
-  "size": 5544808,
-  "notes": "2.11.28:\n- Relacionadas: el texto de la ficha ya no aparece antes de la animación; Relacionadas más liviana.\n- Al empezar el video, la carga se queda hasta que la imagen está quieta (menos parpadeo negro).\n- Mejor versión: ya no marca «sin respuesta» a fuentes lentas."
+  "versionCode": 181,
+  "versionName": "2.11.29",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.29.apk",
+  "sha256": "5813f76b742b46eb39030d5acf22cfae4bb1b1756943d51565c234cc0c15fd69",
+  "size": 5544818,
+  "notes": "2.11.29:\n- Mejor versión: prioridad 1080p; avisa si hay 4K en Copias.\n- Si una fuente suena sin imagen, pasa sola a otra.\n- Grilla de categoría: entrada animada y carátulas grandes centradas.\n- Carátula de la ficha ya no desaparece al volver de Reparto."
 }
