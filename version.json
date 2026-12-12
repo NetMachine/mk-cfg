@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "2.11.30",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.30.apk",
-  "sha256": "1dccd5906f3537a7cf5123c12601c5f71413c6e87947b26528b1d6443fbc94f4",
-  "size": 5544809,
-  "notes": "2.11.30:\n- Al reproducir se detiene el trabajo de fondo de Películas/Series.\n- Volver de la ficha a Inicio: la carátula vuelve a su lugar.\n- Botones de la ficha sin parpadeo al pulsar Ver.\n- Carátulas nítidas antes al soltar; ficha precargada antes.\n- Relacionadas: viaje de la carátula más fluido; más grandes sin descripción.\n- Inicio no se rearma al entrar."
+  "versionCode": 183,
+  "versionName": "2.11.31",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.31.apk",
+  "sha256": "c16785431d7c43eaf2880b182c356cbefb298a3da89f032151e8ba1118b62aa3",
+  "size": 5544813,
+  "notes": "2.11.31:\n- Más fluidez en Inicio: sin precargas de fichas ni fuentes al navegar.\n- Buscar mejor versión: empieza por la mayor resolución y para al hallar 1080p.\n- Botones de la ficha sin parpadeo al pulsar Ver.\n- Carátulas: una sola imagen nítida cuando ya está en disco.\n- 4K: se suelta la memoria de carátulas al reproducir."
 }
