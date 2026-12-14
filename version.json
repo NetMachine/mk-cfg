@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "2.11.33",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.33.apk",
-  "sha256": "ee2f8a0ce20fdb42acd32b94e047d0a2d7a0e91499c8cf32ef2f8529d6f8f1cc",
-  "size": 5561751,
-  "notes": "2.11.33:\n- Elegir episodio en el menú del reproductor vuelve a funcionar (también «Siguiente episodio»).\n- Todos los subtítulos de texto toman la configuración de la app (tamaño, fuente, color, borde, fondo y posición), también ASS, WebVTT y archivos bajados.\n- En equipos de 1 GB las copias 4K van detrás de las 1080p salvo que elijas la 4K; el 4K arranca con menos carga.\n- «Buscar mejor versión» termina antes; fichas y entrada a Películas más rápidas.\n- Menos tirones y memoria al volver del video y durante el video.\n- Copias con formato no compatible ya no se reintentan.\n- La píldora «Volviendo a TV en vivo…» queda hasta que aparece el canal."
+  "versionCode": 186,
+  "versionName": "2.11.34",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.34.apk",
+  "sha256": "b61a4957bc45e61c96fab5be6b31e491d5aa41d1e54e3ca8ba666dd84496ed58",
+  "size": 5561750,
+  "notes": "2.11.34:\n- Arreglado: Películas y Series se cerraban al abrir fichas (fondo HD guardado en disco).\n- Incluye todo lo de 2.11.33."
 }
