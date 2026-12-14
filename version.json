@@ -1,8 +1,8 @@
 {
-  "versionCode": 190,
-  "versionName": "2.11.38",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.38.apk",
-  "sha256": "0304d2c13f8e9710d345aad1e7861057f4279f3eed0822fa3f85a67cc5bcff0a",
-  "size": 5595832,
-  "notes": "2.11.38:\n- Desde Relacionadas la carátula ahora sí viaja a la ficha.\n- La vista del video se arma con menos espera al pulsar Ver.\n- Películas usa más memoria para recargar menos carátulas (más fluidez).\n- Con Películas/Series abierta, TV en vivo deja de trabajar de fondo (sin cerrarse)."
+  "versionCode": 191,
+  "versionName": "2.11.39",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.39.apk",
+  "sha256": "fca82fa07a2f20984cf8a99b8a1c43da3f810be50c1edf23a7e28e598335db4e",
+  "size": 5595820,
+  "notes": "2.11.39:\n- Tarjetas y sinopsis del banner se dibujan con menos trabajo al cambiar de foco.\n- Películas parte menos sus cachés de carátulas (menos recargas al navegar).\n- Series: elegir el episodio a seguir ya no traba la pantalla.\n- Registro de rendimiento más completo."
 }
