@@ -1,8 +1,8 @@
 {
-  "versionCode": 186,
-  "versionName": "2.11.34",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.34.apk",
-  "sha256": "b61a4957bc45e61c96fab5be6b31e491d5aa41d1e54e3ca8ba666dd84496ed58",
-  "size": 5561750,
-  "notes": "2.11.34:\n- Arreglado: Películas y Series se cerraban al abrir fichas (fondo HD guardado en disco).\n- Incluye todo lo de 2.11.33."
+  "versionCode": 187,
+  "versionName": "2.11.35",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.35.apk",
+  "sha256": "fbc4b0c237e85499bdb37d8561d563b03f0768c688100b1a56355f48b6175e6b",
+  "size": 5578138,
+  "notes": "2.11.35:\n- Películas y Series más fluidas y con menos memoria.\n- Títulos repetidos de distintos servidores se unen en uno solo.\n- «Ver» elige la copia que mejor funciona en tu idioma (hasta 1080p) y recuerda la que anduvo bien.\n- Copias muestra idioma, calidad y fallos de cada una.\n- La pantalla de carga ya no queda pegada con la película sonando.\n- Buscador: la carátula se abre con la misma animación que en Inicio y las demás no desaparecen antes de tiempo."
 }
