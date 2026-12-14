@@ -1,8 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "2.11.36",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.36.apk",
-  "sha256": "f3aedf7bc93ca7991f656a41ec7ff2acaa7a8655aa3a15235464b3ea538b5f88",
-  "size": 5594511,
-  "notes": "2.11.36:\n- La ficha ya no mezcla datos de otra película con el mismo nombre.\n- Desde Relacionadas la carátula vuelve a viajar a la ficha.\n- Buscador: las carátulas grandes ya no crecen de más al abrir la ficha.\n- Los botones y «Ver ahora» aparecen junto con la descripción, también al volver de una película."
+  "versionCode": 189,
+  "versionName": "2.11.37",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.37.apk",
+  "sha256": "74c5860b661286cd4d47801cdc7eba868cc42dc5a502a3b640401aaf4e78002d",
+  "size": 5595826,
+  "notes": "2.11.37:\n- Desde Relacionadas la carátula espera un instante y viaja a la ficha.\n- «Cargando…» ya no queda tapado por la carátula.\n- La ficha se arma más liviana al abrirla y al quedarse quieto en ella."
 }
