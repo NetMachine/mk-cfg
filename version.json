@@ -1,8 +1,8 @@
 {
-  "versionCode": 187,
-  "versionName": "2.11.35",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.35.apk",
-  "sha256": "fbc4b0c237e85499bdb37d8561d563b03f0768c688100b1a56355f48b6175e6b",
-  "size": 5578138,
-  "notes": "2.11.35:\n- Películas y Series más fluidas y con menos memoria.\n- Títulos repetidos de distintos servidores se unen en uno solo.\n- «Ver» elige la copia que mejor funciona en tu idioma (hasta 1080p) y recuerda la que anduvo bien.\n- Copias muestra idioma, calidad y fallos de cada una.\n- La pantalla de carga ya no queda pegada con la película sonando.\n- Buscador: la carátula se abre con la misma animación que en Inicio y las demás no desaparecen antes de tiempo."
+  "versionCode": 188,
+  "versionName": "2.11.36",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.36.apk",
+  "sha256": "f3aedf7bc93ca7991f656a41ec7ff2acaa7a8655aa3a15235464b3ea538b5f88",
+  "size": 5594511,
+  "notes": "2.11.36:\n- La ficha ya no mezcla datos de otra película con el mismo nombre.\n- Desde Relacionadas la carátula vuelve a viajar a la ficha.\n- Buscador: las carátulas grandes ya no crecen de más al abrir la ficha.\n- Los botones y «Ver ahora» aparecen junto con la descripción, también al volver de una película."
 }
