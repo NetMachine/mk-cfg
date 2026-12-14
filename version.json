@@ -1,8 +1,8 @@
 {
-  "versionCode": 183,
-  "versionName": "2.11.31",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.31.apk",
-  "sha256": "c16785431d7c43eaf2880b182c356cbefb298a3da89f032151e8ba1118b62aa3",
-  "size": 5544813,
-  "notes": "2.11.31:\n- Más fluidez en Inicio: sin precargas de fichas ni fuentes al navegar.\n- Buscar mejor versión: empieza por la mayor resolución y para al hallar 1080p.\n- Botones de la ficha sin parpadeo al pulsar Ver.\n- Carátulas: una sola imagen nítida cuando ya está en disco.\n- 4K: se suelta la memoria de carátulas al reproducir."
+  "versionCode": 184,
+  "versionName": "2.11.32",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.32.apk",
+  "sha256": "e4674ab430cc294e7c7f14452a29f471fd70e41b4263df0132a62bd06756e93c",
+  "size": 5545370,
+  "notes": "2.11.32:\n- Más fluidez y menos memoria en Películas, Series y el reproductor.\n- Fichas más rápidas: se pausan descargas de fondo mientras carga.\n- Aviso de «Sin internet» y «Internet volvió» en TV en vivo y en Inicio de Películas/Series.\n- Cortes cortos de internet ya no cambian de dirección ni marcan servidores caídos.\n- Ícono del canal siempre correcto.\n- Pantalla de carga con logo centrado y sin pestañeo negro.\n- Aviso visible al volver a TV en vivo."
 }
