@@ -1,8 +1,8 @@
 {
-  "versionCode": 184,
-  "versionName": "2.11.32",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.32.apk",
-  "sha256": "e4674ab430cc294e7c7f14452a29f471fd70e41b4263df0132a62bd06756e93c",
-  "size": 5545370,
-  "notes": "2.11.32:\n- Más fluidez y menos memoria en Películas, Series y el reproductor.\n- Fichas más rápidas: se pausan descargas de fondo mientras carga.\n- Aviso de «Sin internet» y «Internet volvió» en TV en vivo y en Inicio de Películas/Series.\n- Cortes cortos de internet ya no cambian de dirección ni marcan servidores caídos.\n- Ícono del canal siempre correcto.\n- Pantalla de carga con logo centrado y sin pestañeo negro.\n- Aviso visible al volver a TV en vivo."
+  "versionCode": 185,
+  "versionName": "2.11.33",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.33.apk",
+  "sha256": "ee2f8a0ce20fdb42acd32b94e047d0a2d7a0e91499c8cf32ef2f8529d6f8f1cc",
+  "size": 5561751,
+  "notes": "2.11.33:\n- Elegir episodio en el menú del reproductor vuelve a funcionar (también «Siguiente episodio»).\n- Todos los subtítulos de texto toman la configuración de la app (tamaño, fuente, color, borde, fondo y posición), también ASS, WebVTT y archivos bajados.\n- En equipos de 1 GB las copias 4K van detrás de las 1080p salvo que elijas la 4K; el 4K arranca con menos carga.\n- «Buscar mejor versión» termina antes; fichas y entrada a Películas más rápidas.\n- Menos tirones y memoria al volver del video y durante el video.\n- Copias con formato no compatible ya no se reintentan.\n- La píldora «Volviendo a TV en vivo…» queda hasta que aparece el canal."
 }
