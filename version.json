@@ -1,8 +1,8 @@
 {
-  "versionCode": 195,
-  "versionName": "2.11.43",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.43.apk",
-  "sha256": "9f2c313b84c8489ef6fd7f5a6dd55d04ff0f61b3c893b305f770ab76151cb9ca",
-  "size": 5595827,
-  "notes": "2.11.43:\n- La ficha ya no se congela unos segundos antes de dar Ver.\n- Entrar a Películas es más rápido: Inicio ya no se arma de nuevo cada vez.\n- Relacionadas más fluida y con menos memoria."
+  "versionCode": 196,
+  "versionName": "2.11.44",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.44.apk",
+  "sha256": "1145abbad3852a5cb05402b13c5b4b17b0533b820a07086571e250fc547d1f6a",
+  "size": 5595828,
+  "notes": "2.11.44:\n- Al volver del video, los botones y «Ver ahora» aparecen junto con la ficha.\n- Las películas de un actor se abren sin trabarse.\n- Nuevo: cuadros por segundo (cps) junto a la RAM libre, con su propio interruptor en Ajustes."
 }
