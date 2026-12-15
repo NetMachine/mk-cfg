@@ -1,8 +1,8 @@
 {
-  "versionCode": 191,
-  "versionName": "2.11.39",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.39.apk",
-  "sha256": "fca82fa07a2f20984cf8a99b8a1c43da3f810be50c1edf23a7e28e598335db4e",
-  "size": 5595820,
-  "notes": "2.11.39:\n- Tarjetas y sinopsis del banner se dibujan con menos trabajo al cambiar de foco.\n- Películas parte menos sus cachés de carátulas (menos recargas al navegar).\n- Series: elegir el episodio a seguir ya no traba la pantalla.\n- Registro de rendimiento más completo."
+  "versionCode": 192,
+  "versionName": "2.11.40",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.40.apk",
+  "sha256": "8b3dac6c8c7731b169ad415c9f4c3b00ff1bc287f19fd52a6f4384dda3af666e",
+  "size": 5595835,
+  "notes": "2.11.40:\n- Películas y Series guardan más carátulas en el equipo: menos recargas al bajar hondo en Inicio.\n- La limpieza de la caché ya no corre mientras navegas.\n- Registro de rendimiento más completo."
 }
