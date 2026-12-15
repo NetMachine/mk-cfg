@@ -1,8 +1,8 @@
 {
-  "versionCode": 193,
-  "versionName": "2.11.41",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.41.apk",
-  "sha256": "7ae74f3d6a6f5847592415a64dcb0beb3bd36fafe393d14937f6da94931df507",
-  "size": 5595828,
-  "notes": "2.11.41:\n- Películas y Series guardan el doble de carátulas en el equipo (200 MB): menos borrados y recargas al recorrer Inicio.\n- Registro de rendimiento más completo."
+  "versionCode": 194,
+  "versionName": "2.11.42",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.42.apk",
+  "sha256": "d7a0c9b9cd80d6a017fe993cc3c0a786ab1cb2965abd2b7904ac5ffb2a8b4050",
+  "size": 5595826,
+  "notes": "2.11.42:\n- Las carátulas de Películas que no cargaban ya no quedan vacías: se prueba la del servidor y, si tampoco llega, se ve el nombre y el año; se reintentan al volver a Inicio.\n- Entrada a Películas más liviana.\n- Abrir el Reparto en la ficha ya no se congela."
 }
