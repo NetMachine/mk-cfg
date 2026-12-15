@@ -1,8 +1,8 @@
 {
-  "versionCode": 196,
-  "versionName": "2.11.44",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.44.apk",
-  "sha256": "1145abbad3852a5cb05402b13c5b4b17b0533b820a07086571e250fc547d1f6a",
-  "size": 5595828,
-  "notes": "2.11.44:\n- Al volver del video, los botones y «Ver ahora» aparecen junto con la ficha.\n- Las películas de un actor se abren sin trabarse.\n- Nuevo: cuadros por segundo (cps) junto a la RAM libre, con su propio interruptor en Ajustes."
+  "versionCode": 197,
+  "versionName": "2.11.45",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.45.apk",
+  "sha256": "5c5587270b95b480073d73ca3b05fe6c7b2a6d635ea0ac57d6bf9de105304a47",
+  "size": 5595831,
+  "notes": "2.11.45:\n- Atrás al tope de Inicio desde filas lejanas, sin trabarse.\n- Al volver del video, «Ver ahora» responde de inmediato.\n- Desde Relacionadas, la carátula viaja a la ficha junto con el fondo y la descripción."
 }
