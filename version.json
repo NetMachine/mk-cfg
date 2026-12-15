@@ -1,8 +1,8 @@
 {
-  "versionCode": 194,
-  "versionName": "2.11.42",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.42.apk",
-  "sha256": "d7a0c9b9cd80d6a017fe993cc3c0a786ab1cb2965abd2b7904ac5ffb2a8b4050",
-  "size": 5595826,
-  "notes": "2.11.42:\n- Las carátulas de Películas que no cargaban ya no quedan vacías: se prueba la del servidor y, si tampoco llega, se ve el nombre y el año; se reintentan al volver a Inicio.\n- Entrada a Películas más liviana.\n- Abrir el Reparto en la ficha ya no se congela."
+  "versionCode": 195,
+  "versionName": "2.11.43",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.43.apk",
+  "sha256": "9f2c313b84c8489ef6fd7f5a6dd55d04ff0f61b3c893b305f770ab76151cb9ca",
+  "size": 5595827,
+  "notes": "2.11.43:\n- La ficha ya no se congela unos segundos antes de dar Ver.\n- Entrar a Películas es más rápido: Inicio ya no se arma de nuevo cada vez.\n- Relacionadas más fluida y con menos memoria."
 }
