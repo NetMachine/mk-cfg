@@ -1,8 +1,8 @@
 {
-  "versionCode": 192,
-  "versionName": "2.11.40",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.40.apk",
-  "sha256": "8b3dac6c8c7731b169ad415c9f4c3b00ff1bc287f19fd52a6f4384dda3af666e",
-  "size": 5595835,
-  "notes": "2.11.40:\n- Películas y Series guardan más carátulas en el equipo: menos recargas al bajar hondo en Inicio.\n- La limpieza de la caché ya no corre mientras navegas.\n- Registro de rendimiento más completo."
+  "versionCode": 193,
+  "versionName": "2.11.41",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.41.apk",
+  "sha256": "7ae74f3d6a6f5847592415a64dcb0beb3bd36fafe393d14937f6da94931df507",
+  "size": 5595828,
+  "notes": "2.11.41:\n- Películas y Series guardan el doble de carátulas en el equipo (200 MB): menos borrados y recargas al recorrer Inicio.\n- Registro de rendimiento más completo."
 }
