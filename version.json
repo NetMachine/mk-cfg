@@ -1,8 +1,8 @@
 {
-  "versionCode": 199,
-  "versionName": "2.11.47",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.47.apk",
-  "sha256": "f60331fc29098b59676daaa1095a040c590d5bac60487c4bfe4fdb17147950fd",
-  "size": 5612215,
-  "notes": "2.11.47:\n- Relacionadas nuevo: carátulas grandes al navegar; con OK se achican y aparecen título, descripción, «Ver ahora» (reproduce directo) y «Ficha».\n- Atrás, ▲ o ◀/▶ vuelven a las carátulas grandes."
+  "versionCode": 200,
+  "versionName": "2.11.48",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.48.apk",
+  "sha256": "73f2af09bd8e30f5640b16486a1b23e7e0245f1318ef477cf74875bb9628aab2",
+  "size": 5612209,
+  "notes": "2.11.48:\n- Relacionadas: el selector ya no se sale de la pantalla.\n- Relacionadas: el fondo no cambia al navegar; cambia al abrir «Ficha».\n- TV en vivo sin el «Volumen extra de películas» (solo Películas y Series)."
 }
