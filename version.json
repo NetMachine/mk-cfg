@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "2.11.49",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.49.apk",
-  "sha256": "b5612854360f34a49a7deac876e20293d2bb4c4fc8849b19ce947ade434833e1",
-  "size": 5612208,
-  "notes": "2.11.49:\n- Relacionadas → «Ficha» abre más rápido (el fondo se prepara con el OK).\n- Relacionadas: menos tirones al abrir la pestaña.\n- Menos congelados al volver de una película."
+  "versionCode": 202,
+  "versionName": "2.11.50",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.50.apk",
+  "sha256": "3e341b67a3dfbc8f5bbab0e321f34b4ac2485a8cc29b5e2d1cfc4afca5433840",
+  "size": 5612215,
+  "notes": "2.11.50:\n- Relacionadas sin guardar se arma más rápido.\n- Menos limpiezas de memoria en Películas y Series.\n- Registro de memoria por tarea para el diag."
 }
