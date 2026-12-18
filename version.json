@@ -1,8 +1,8 @@
 {
-  "versionCode": 200,
-  "versionName": "2.11.48",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.48.apk",
-  "sha256": "73f2af09bd8e30f5640b16486a1b23e7e0245f1318ef477cf74875bb9628aab2",
-  "size": 5612209,
-  "notes": "2.11.48:\n- Relacionadas: el selector ya no se sale de la pantalla.\n- Relacionadas: el fondo no cambia al navegar; cambia al abrir «Ficha».\n- TV en vivo sin el «Volumen extra de películas» (solo Películas y Series)."
+  "versionCode": 201,
+  "versionName": "2.11.49",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.49.apk",
+  "sha256": "b5612854360f34a49a7deac876e20293d2bb4c4fc8849b19ce947ade434833e1",
+  "size": 5612208,
+  "notes": "2.11.49:\n- Relacionadas → «Ficha» abre más rápido (el fondo se prepara con el OK).\n- Relacionadas: menos tirones al abrir la pestaña.\n- Menos congelados al volver de una película."
 }
