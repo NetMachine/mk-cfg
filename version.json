@@ -1,8 +1,8 @@
 {
-  "versionCode": 198,
-  "versionName": "2.11.46",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.46.apk",
-  "sha256": "3eb5ceb4827086c7e93f6e36b5bc591991dd8e9daec04c9d3594fbc7fc6d0d9a",
-  "size": 5595835,
-  "notes": "2.11.46:\n- La carátula de Relacionadas vuelve a viajar fluida.\n- Al pasar de Reparto a Relacionadas la pestaña entra más rápido.\n- «Volviendo a TV en vivo…» se quita apenas TV en vivo está en pantalla, sin esperar al canal."
+  "versionCode": 199,
+  "versionName": "2.11.47",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.47.apk",
+  "sha256": "f60331fc29098b59676daaa1095a040c590d5bac60487c4bfe4fdb17147950fd",
+  "size": 5612215,
+  "notes": "2.11.47:\n- Relacionadas nuevo: carátulas grandes al navegar; con OK se achican y aparecen título, descripción, «Ver ahora» (reproduce directo) y «Ficha».\n- Atrás, ▲ o ◀/▶ vuelven a las carátulas grandes."
 }
