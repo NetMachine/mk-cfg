@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "2.11.51",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.51.apk",
-  "sha256": "0965ded67bd7f668a4432a5e681782c7e5991940747b651d9075cd3633435ee5",
-  "size": 5612219,
-  "notes": "2.11.51:\n- «Cargando» al instante al pulsar Ver.\n- Ver reproduce en 1080p; botón «Versión 4K» en la ficha cuando hay 4K.\n- Un 4K trabado pasa solo a otra copia.\n- Durante el 4K no se descarga nada más."
+  "versionCode": 204,
+  "versionName": "2.11.52",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.52.apk",
+  "sha256": "a0ffa61f947bb38225734842a41135fb3307a33650e4b073257bb5597c9666bc",
+  "size": 5612198,
+  "notes": "2.11.52:\n- «Cargando» más liviano.\n- TV en vivo queda protegida con la pantalla apagada o en Películas.\n- Tras un cierre del sistema, arranque sin trabas.\n- Cambiar canal siempre recorre la lista anclada.\n- Diagnóstico con la sesión anterior."
 }
