@@ -1,8 +1,8 @@
 {
-  "versionCode": 204,
-  "versionName": "2.11.52",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.52.apk",
-  "sha256": "a0ffa61f947bb38225734842a41135fb3307a33650e4b073257bb5597c9666bc",
-  "size": 5612198,
-  "notes": "2.11.52:\n- «Cargando» más liviano.\n- TV en vivo queda protegida con la pantalla apagada o en Películas.\n- Tras un cierre del sistema, arranque sin trabas.\n- Cambiar canal siempre recorre la lista anclada.\n- Diagnóstico con la sesión anterior."
+  "versionCode": 205,
+  "versionName": "2.11.53",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.53.apk",
+  "sha256": "92bc27214c121ecb654585bb23ec8f76213b216d7cd76bee2cc6144eb8de1da8",
+  "size": 5628585,
+  "notes": "2.11.53:\n- 4K: se libera memoria antes de empezar (menos trabas al cargar).\n- Subtítulos más livianos.\n- Limpieza de memoria al salir de un 4K."
 }
