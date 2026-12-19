@@ -1,8 +1,8 @@
 {
-  "versionCode": 206,
-  "versionName": "2.11.54",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.54.apk",
-  "sha256": "757475bd8f2b876c14a2e5b1f6cbb5aac6f02204f9c83588976268a1e10464a1",
-  "size": 5628593,
-  "notes": "2.11.54:\n- 4K: Películas usa menos memoria mientras suena.\n- 4K trabado por memoria: espera antes de cambiar de copia y no la olvida.\n- Registro para saber cuándo se cierra TV en vivo durante el 4K."
+  "versionCode": 207,
+  "versionName": "2.11.55",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.55.apk",
+  "sha256": "7c39fac7aa3a1ddaab764dfdfd3bfee3dc6a7f2c6d1056ec03bd8e45cacc8bbb",
+  "size": 5628605,
+  "notes": "2.11.55:\n- 4K: menos memoria en el búfer y al empezar.\n- Sin congelado al volver de un 4K.\n- Aviso de «Sin internet», «Wifi desconectado» o «El canal no está enviando video».\n- Ajustes › Registro: «Borrar historial del diagnóstico»."
 }
