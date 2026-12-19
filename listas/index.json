@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "kind": "imk-index",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 310000,
+ "alg": "AES-256-GCM",
+ "salt": "VFJjzWOaSft1bKS8IcW4Hw==",
+ "iv": "4MfRt764ajsONTaE",
+ "ct": "8sI0zgs03WI6zntUTDxiLijJsr7QUu26Dh3\/OwKc4ecyi1gp7q0CSjVwm5yynEQSYVX9gXrZCnGFTUGKDcovtY9wLHBmhLBvY8vVn\/kJh\/P3zWGNdtF8XokX6wxEHJPKKfn6uLGg5YHscBROQrA\/26r185TiSDBzxwTqrlWao8LKtL2OUoMK5A=="
+}
