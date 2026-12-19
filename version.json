@@ -1,8 +1,8 @@
 {
-  "versionCode": 202,
-  "versionName": "2.11.50",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.50.apk",
-  "sha256": "3e341b67a3dfbc8f5bbab0e321f34b4ac2485a8cc29b5e2d1cfc4afca5433840",
-  "size": 5612215,
-  "notes": "2.11.50:\n- Relacionadas sin guardar se arma más rápido.\n- Menos limpiezas de memoria en Películas y Series.\n- Registro de memoria por tarea para el diag."
+  "versionCode": 203,
+  "versionName": "2.11.51",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.51.apk",
+  "sha256": "0965ded67bd7f668a4432a5e681782c7e5991940747b651d9075cd3633435ee5",
+  "size": 5612219,
+  "notes": "2.11.51:\n- «Cargando» al instante al pulsar Ver.\n- Ver reproduce en 1080p; botón «Versión 4K» en la ficha cuando hay 4K.\n- Un 4K trabado pasa solo a otra copia.\n- Durante el 4K no se descarga nada más."
 }
