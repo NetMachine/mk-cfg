@@ -1,8 +1,8 @@
 {
-  "versionCode": 207,
-  "versionName": "2.11.55",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.55.apk",
-  "sha256": "7c39fac7aa3a1ddaab764dfdfd3bfee3dc6a7f2c6d1056ec03bd8e45cacc8bbb",
-  "size": 5628605,
-  "notes": "2.11.55:\n- 4K: menos memoria en el búfer y al empezar.\n- Sin congelado al volver de un 4K.\n- Aviso de «Sin internet», «Wifi desconectado» o «El canal no está enviando video».\n- Ajustes › Registro: «Borrar historial del diagnóstico»."
+  "versionCode": 208,
+  "versionName": "2.11.56",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.56.apk",
+  "sha256": "14afdaf88fcc0939869397ea07229adc4e8197e604d1e51ddaf012301f16cee1",
+  "size": 5628595,
+  "notes": "2.11.56:\n- 4K: siempre 20 s cargados por delante y menos memoria.\n- El equipo madre ya no recibe respaldos de otros equipos.\n- Al volver a la lista, el selector queda en el canal en pantalla.\n- Más registro de memoria."
 }
