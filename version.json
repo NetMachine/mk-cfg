@@ -1,8 +1,8 @@
 {
-  "versionCode": 209,
-  "versionName": "2.11.57",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.57.apk",
-  "sha256": "2bc5b6467b4099bf7787c3ad1020b0e15e2e70d73edab02b25d10b34a31ebb51",
-  "size": 5628588,
-  "notes": "2.11.57:\n- 4K: al reconectar ya no se traba recolectando memoria.\n- 4K: menos memoria durante la película.\n- Más registro para el diagnóstico del 4K."
+  "versionCode": 210,
+  "versionName": "2.11.58",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.58.apk",
+  "sha256": "bfed51fd44b51d8d8d7eb45e31f3ab6a11ade0db9acf03721da34e12f59e9859",
+  "size": 5628596,
+  "notes": "2.11.58:\n- 4K: búfer en disco siempre activo y menos RAM: sin congelados ni avisos de app detenida.\n- 4K: arranque más liviano.\n- Aviso de internet: confirma antes de avisar."
 }
