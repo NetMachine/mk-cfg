@@ -1,8 +1,8 @@
 {
-  "versionCode": 208,
-  "versionName": "2.11.56",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.56.apk",
-  "sha256": "14afdaf88fcc0939869397ea07229adc4e8197e604d1e51ddaf012301f16cee1",
-  "size": 5628595,
-  "notes": "2.11.56:\n- 4K: siempre 20 s cargados por delante y menos memoria.\n- El equipo madre ya no recibe respaldos de otros equipos.\n- Al volver a la lista, el selector queda en el canal en pantalla.\n- Más registro de memoria."
+  "versionCode": 209,
+  "versionName": "2.11.57",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.57.apk",
+  "sha256": "2bc5b6467b4099bf7787c3ad1020b0e15e2e70d73edab02b25d10b34a31ebb51",
+  "size": 5628588,
+  "notes": "2.11.57:\n- 4K: al reconectar ya no se traba recolectando memoria.\n- 4K: menos memoria durante la película.\n- Más registro para el diagnóstico del 4K."
 }
