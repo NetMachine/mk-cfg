@@ -1,8 +1,8 @@
 {
-  "versionCode": 212,
-  "versionName": "2.11.60",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.60.apk",
-  "sha256": "d8336455731ae7024fb188583f71cce7de5a53552862afe210c88fce4786c7dd",
-  "size": 5628605,
-  "notes": "2.11.60:\n- 4K: el búfer en disco ya no se suelta al tardar en partir.\n- Se mide la velocidad real de la red con búfer en disco.\n- El menú del reproductor se prepara antes y abre rápido la primera vez.\n- Al volver a la ficha responde antes."
+  "versionCode": 213,
+  "versionName": "2.11.61",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.61.apk",
+  "sha256": "c7761a8bdd5bd4fa9a4486de2e8deb0c6bfcafe9a687182fe1cd1ad3d62eed24",
+  "size": 5628595,
+  "notes": "2.11.61:\n- El búfer en disco reconecta al tiro si la descarga falla.\n- La pantalla de carga se queda hasta que la imagen avanza (sin negro).\n- 4K con más reserva en RAM cuando el disco va adelantado.\n- Registro de memoria durante el 4K."
 }
