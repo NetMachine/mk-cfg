@@ -1,8 +1,8 @@
 {
-  "versionCode": 214,
-  "versionName": "2.11.62",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.62.apk",
-  "sha256": "178486b74974fe5e19405da84b8205b3dd717fd60d92d3bd359cdc0b77221ac6",
-  "size": 5628585,
-  "notes": "2.11.62:\n- Sin pantalla negra: la carga se queda hasta que el video avance y avisa si el servidor va lento.\n- Menos fuentes marcadas como caídas por error: espera si llegan datos y no choca conexiones de la misma cuenta.\n- Fuentes: estado de cada servidor en tiempo real (En línea, Lenta, Caída).\n- Grilla y ficha más fluidas al abrir."
+  "versionCode": 215,
+  "versionName": "2.11.63",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.63.apk",
+  "sha256": "45d0505bd8554e2aa039d520470c924b6d6d4c4c65f37dc0e072575511791a5b",
+  "size": 5628587,
+  "notes": "2.11.63:\n- Al volver de la película, la ficha responde al instante.\n- Fuentes: estado del servidor (En línea, Lenta, Llena, Caída), cuenta, vencimiento y conexiones.\n- Cada fuente muestra resolución, audios, subtítulos y tamaño antes de reproducir."
 }
