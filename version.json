@@ -1,8 +1,8 @@
 {
-  "versionCode": 213,
-  "versionName": "2.11.61",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.61.apk",
-  "sha256": "c7761a8bdd5bd4fa9a4486de2e8deb0c6bfcafe9a687182fe1cd1ad3d62eed24",
-  "size": 5628595,
-  "notes": "2.11.61:\n- El búfer en disco reconecta al tiro si la descarga falla.\n- La pantalla de carga se queda hasta que la imagen avanza (sin negro).\n- 4K con más reserva en RAM cuando el disco va adelantado.\n- Registro de memoria durante el 4K."
+  "versionCode": 214,
+  "versionName": "2.11.62",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.62.apk",
+  "sha256": "178486b74974fe5e19405da84b8205b3dd717fd60d92d3bd359cdc0b77221ac6",
+  "size": 5628585,
+  "notes": "2.11.62:\n- Sin pantalla negra: la carga se queda hasta que el video avance y avisa si el servidor va lento.\n- Menos fuentes marcadas como caídas por error: espera si llegan datos y no choca conexiones de la misma cuenta.\n- Fuentes: estado de cada servidor en tiempo real (En línea, Lenta, Caída).\n- Grilla y ficha más fluidas al abrir."
 }
