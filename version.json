@@ -1,8 +1,8 @@
 {
-  "versionCode": 216,
-  "versionName": "2.11.64",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.64.apk",
-  "sha256": "58391dc656b6d07a21a7a3fa851aa6377a1d45145d2377dc6d4494102a2f1a56",
-  "size": 5628584,
-  "notes": "2.11.64:\n- Buscar mejor versión más rápida y liviana: lee 64 KB por fuente y se pausa mientras usas el control.\n- Películas MP4 largas: resolución e idiomas leídos sin esperar al sistema.\n- Menú del reproductor: fuentes Llenas o Caídas marcadas."
+  "versionCode": 217,
+  "versionName": "2.11.65",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.65.apk",
+  "sha256": "564bf6c61559ff7637246387376e04b150930b2888c21a39108d26fc89e84d8c",
+  "size": 5644975,
+  "notes": "2.11.65:\n- 4K: el búfer en disco vuelve a encenderse al cambiar de una fuente 1080p a una 4K.\n- MP4 grandes: lectura de pistas con tope de 6 s.\n- Diagnóstico: más detalle de memoria y de pausas del equipo."
 }
