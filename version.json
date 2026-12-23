@@ -1,8 +1,8 @@
 {
-  "versionCode": 218,
-  "versionName": "2.11.66",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.66.apk",
-  "sha256": "08d8a9b6c98857c20d6feebb44a63d904cc2155d1d56154937adae15476e0e3b",
-  "size": 5644988,
-  "notes": "2.11.66:\n- Diagnóstico: el conteo de memoria funciona en películas largas.\n- Diagnóstico: registra las pausas de 1 s o más del equipo."
+  "versionCode": 219,
+  "versionName": "2.11.67",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.67.apk",
+  "sha256": "540d652f47979bf871d9866d81c8eeef4944434d7005f689f013e85d8ddaa094",
+  "size": 5644990,
+  "notes": "2.11.67:\n- Sin pantalla negra mientras carga la película.\n- Ver ahora: empieza por la fuente que funciona y salta antes la que no envía nada.\n- Menú y volumen listos durante la carga, también en 4K.\n- 4K: menos RAM en el búfer."
 }
