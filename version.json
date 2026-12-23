@@ -1,8 +1,8 @@
 {
-  "versionCode": 220,
-  "versionName": "2.11.68",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.68.apk",
-  "sha256": "1a24d4a65e76afd9169be20548d61a24e5cd518a26cdcb37fd8631ed82cf86b6",
-  "size": 5644981,
-  "notes": "2.11.68:\n- La versión que eliges (por ejemplo 4K) siempre parte primero.\n- Ver ahora prueba las fuentes siguientes en paralelo y salta a la que responde.\n- Arreglo: la imagen de carga ya no se quita antes de tiempo.\n- Al pasar de 4K a otra calidad se apaga el modo 4K."
+  "versionCode": 221,
+  "versionName": "2.11.69",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.69.apk",
+  "sha256": "f45b929c02a5f94e5a245be68d8c16380cf6e10cde3eeb4a22edfb1d98f93abf",
+  "size": 5644982,
+  "notes": "2.11.69:\n- Vuelve el cambio de fuente normal: la 4K tiene tiempo para partir.\n- Menos memoria durante el video en equipos de 1 GB.\n- El diagnóstico guarda la fluidez, el volumen y el menú."
 }
