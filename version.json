@@ -1,8 +1,8 @@
 {
-  "versionCode": 225,
-  "versionName": "2.11.73",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.73.apk",
-  "sha256": "d69e1c6cc1d04176931b1bd2a66c40332bdc8a060717be40a41e8b8671fd4713",
-  "size": 5644983,
-  "notes": "2.11.73:\n- 4K: a los 3 s del primer cuadro la lectura pasa al búfer en disco sin cortar el video (menos cortes).\n- El búfer en disco arranca con prioridad normal y tiene hasta 10 s para abrir."
+  "versionCode": 226,
+  "versionName": "2.11.74",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.74.apk",
+  "sha256": "69a1a31b6a9416b6d04e312031f643dd1453f93155e2a839cbbbc4ab343a67c8",
+  "size": 5644989,
+  "notes": "2.11.74:\n- Prueba: búfer en disco apagado (también en 4K).\n- Con 4K, la precarga de Películas y las tareas de arranque esperan a que termine el video.\n- Aro de carga suave, sin el punto brillante.\n- Registro de cortes más preciso."
 }
