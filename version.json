@@ -1,8 +1,8 @@
 {
-  "versionCode": 217,
-  "versionName": "2.11.65",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.65.apk",
-  "sha256": "564bf6c61559ff7637246387376e04b150930b2888c21a39108d26fc89e84d8c",
-  "size": 5644975,
-  "notes": "2.11.65:\n- 4K: el búfer en disco vuelve a encenderse al cambiar de una fuente 1080p a una 4K.\n- MP4 grandes: lectura de pistas con tope de 6 s.\n- Diagnóstico: más detalle de memoria y de pausas del equipo."
+  "versionCode": 218,
+  "versionName": "2.11.66",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.66.apk",
+  "sha256": "08d8a9b6c98857c20d6feebb44a63d904cc2155d1d56154937adae15476e0e3b",
+  "size": 5644988,
+  "notes": "2.11.66:\n- Diagnóstico: el conteo de memoria funciona en películas largas.\n- Diagnóstico: registra las pausas de 1 s o más del equipo."
 }
