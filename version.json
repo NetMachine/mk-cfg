@@ -1,8 +1,8 @@
 {
-  "versionCode": 222,
-  "versionName": "2.11.70",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.70.apk",
-  "sha256": "42cde78c38b07ae435b6ace8e7ac2dc2830879cc1f8ab31ee6f4e3adeb0af7bf",
-  "size": 5644984,
-  "notes": "2.11.70:\n- Si la 4K no parte y cae a otra calidad, se apaga el modo 4K.\n- Freno de memoria al cargar una película en equipos de 1 GB.\n- Prueba previa de los servidores de Películas: Ver salta los que rechazan.\n- Arreglo del registro de volumen."
+  "versionCode": 223,
+  "versionName": "2.11.71",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.71.apk",
+  "sha256": "451b741ed3447fefc370a09058fa67ad56c64428362e49996e26d2ffdbee05b2",
+  "size": 5644979,
+  "notes": "2.11.71:\n- Al pulsar Ver: del «Cargando» pasa directo a «Leyendo archivo», sin la ficha en medio ni pantallas vacías.\n- Ver salta los servidores que rechazan películas aunque su cuenta esté activa.\n- No se reconecta a los 8 s si la película sigue bajando.\n- Registro de dónde se van los segundos al abrir una película."
 }
