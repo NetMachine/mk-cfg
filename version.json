@@ -1,8 +1,8 @@
 {
-  "versionCode": 224,
-  "versionName": "2.11.72",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.72.apk",
-  "sha256": "3bdae7c90d994f8818fc7573add79ff6932313ced01c303515c642d8ffa304e0",
-  "size": 5644976,
-  "notes": "2.11.72:\n- Ver abre siempre directo (también 4K): ya no se pierden 8–10 s por fuente esperando el búfer en disco.\n- El búfer en disco se enciende después del primer cuadro y se apaga solo si no responde.\n- Registro del búfer en disco para encontrar la causa."
+  "versionCode": 225,
+  "versionName": "2.11.73",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.73.apk",
+  "sha256": "d69e1c6cc1d04176931b1bd2a66c40332bdc8a060717be40a41e8b8671fd4713",
+  "size": 5644983,
+  "notes": "2.11.73:\n- 4K: a los 3 s del primer cuadro la lectura pasa al búfer en disco sin cortar el video (menos cortes).\n- El búfer en disco arranca con prioridad normal y tiene hasta 10 s para abrir."
 }
