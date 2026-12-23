@@ -1,8 +1,8 @@
 {
-  "versionCode": 223,
-  "versionName": "2.11.71",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.71.apk",
-  "sha256": "451b741ed3447fefc370a09058fa67ad56c64428362e49996e26d2ffdbee05b2",
-  "size": 5644979,
-  "notes": "2.11.71:\n- Al pulsar Ver: del «Cargando» pasa directo a «Leyendo archivo», sin la ficha en medio ni pantallas vacías.\n- Ver salta los servidores que rechazan películas aunque su cuenta esté activa.\n- No se reconecta a los 8 s si la película sigue bajando.\n- Registro de dónde se van los segundos al abrir una película."
+  "versionCode": 224,
+  "versionName": "2.11.72",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.72.apk",
+  "sha256": "3bdae7c90d994f8818fc7573add79ff6932313ced01c303515c642d8ffa304e0",
+  "size": 5644976,
+  "notes": "2.11.72:\n- Ver abre siempre directo (también 4K): ya no se pierden 8–10 s por fuente esperando el búfer en disco.\n- El búfer en disco se enciende después del primer cuadro y se apaga solo si no responde.\n- Registro del búfer en disco para encontrar la causa."
 }
