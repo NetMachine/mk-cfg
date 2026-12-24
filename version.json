@@ -1,8 +1,8 @@
 {
-  "versionCode": 229,
-  "versionName": "2.11.77",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.77.apk",
-  "sha256": "31af3c7cbd1512e5ab5d55d4df514227015c7f3c29a6d057467721f81409dcc5",
-  "size": 5661370,
-  "notes": "2.11.77:\n- Una caída corta de internet o wifi ya no hace abandonar una fuente que andaba bien.\n- Búfer en disco de vuelta en 1080p o menos, sin hacer esperar al abrir (cubre microcortes).\n- «Leyendo archivo» más rápido: se prueban otras fuentes a la vez y se deja antes la que no envía nada.\n- Registro para encontrar la pantalla negra durante «Llenando búfer»."
+  "versionCode": 230,
+  "versionName": "2.11.78",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.78.apk",
+  "sha256": "aa6161709a73e822aa991b5ce5e91c2f55379a6e3b8140e095dae1b83acd2806",
+  "size": 5661374,
+  "notes": "2.11.78:\n- La versión 4K que eliges ya no se cambia sola a 1080p por lentitud mientras lleguen datos (muestra la velocidad).\n- En 4K el menú se prepara cuando el video ya va estable, no durante la carga.\n- 4K con menos memoria: lo que sobra del búfer va al disco.\n- Subtítulos repetidos ya no se vuelven a dibujar."
 }
