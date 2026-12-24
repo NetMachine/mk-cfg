@@ -1,8 +1,8 @@
 {
-  "versionCode": 227,
-  "versionName": "2.11.75",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.75.apk",
-  "sha256": "4d26a889691f515c75b8ae76ee9cc3d4ae2553ce78487e414e3ed4e3fab56f97",
-  "size": 5644977,
-  "notes": "2.11.75:\n- Fichas como «El rey león (2019)» buscan los datos de la película del año correcto (logo, fondo y descripción).\n- Búfer en disco queda apagado (4K fluido sin él).\n- Registro del arranque de la imagen 4K."
+  "versionCode": 228,
+  "versionName": "2.11.76",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.76.apk",
+  "sha256": "6aa1522388dfd16274ea2a866bc25cbcac00b233ea0b217eb516a869447b4be6",
+  "size": 5644987,
+  "notes": "2.11.76:\n- Al pasar de 1080p a 4K a mitad de la película se libera memoria antes de partir el 4K.\n- Si se corta el internet en 4K, al volver se reintenta la misma 4K antes de cambiar de fuente.\n- Registro de arranque del 4K también al cambiar de fuente."
 }
