@@ -1,8 +1,8 @@
 {
-  "versionCode": 228,
-  "versionName": "2.11.76",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.76.apk",
-  "sha256": "6aa1522388dfd16274ea2a866bc25cbcac00b233ea0b217eb516a869447b4be6",
-  "size": 5644987,
-  "notes": "2.11.76:\n- Al pasar de 1080p a 4K a mitad de la película se libera memoria antes de partir el 4K.\n- Si se corta el internet en 4K, al volver se reintenta la misma 4K antes de cambiar de fuente.\n- Registro de arranque del 4K también al cambiar de fuente."
+  "versionCode": 229,
+  "versionName": "2.11.77",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.77.apk",
+  "sha256": "31af3c7cbd1512e5ab5d55d4df514227015c7f3c29a6d057467721f81409dcc5",
+  "size": 5661370,
+  "notes": "2.11.77:\n- Una caída corta de internet o wifi ya no hace abandonar una fuente que andaba bien.\n- Búfer en disco de vuelta en 1080p o menos, sin hacer esperar al abrir (cubre microcortes).\n- «Leyendo archivo» más rápido: se prueban otras fuentes a la vez y se deja antes la que no envía nada.\n- Registro para encontrar la pantalla negra durante «Llenando búfer»."
 }
