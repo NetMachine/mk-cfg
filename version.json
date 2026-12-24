@@ -1,8 +1,8 @@
 {
-  "versionCode": 226,
-  "versionName": "2.11.74",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.74.apk",
-  "sha256": "69a1a31b6a9416b6d04e312031f643dd1453f93155e2a839cbbbc4ab343a67c8",
-  "size": 5644989,
-  "notes": "2.11.74:\n- Prueba: búfer en disco apagado (también en 4K).\n- Con 4K, la precarga de Películas y las tareas de arranque esperan a que termine el video.\n- Aro de carga suave, sin el punto brillante.\n- Registro de cortes más preciso."
+  "versionCode": 227,
+  "versionName": "2.11.75",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.75.apk",
+  "sha256": "4d26a889691f515c75b8ae76ee9cc3d4ae2553ce78487e414e3ed4e3fab56f97",
+  "size": 5644977,
+  "notes": "2.11.75:\n- Fichas como «El rey león (2019)» buscan los datos de la película del año correcto (logo, fondo y descripción).\n- Búfer en disco queda apagado (4K fluido sin él).\n- Registro del arranque de la imagen 4K."
 }
