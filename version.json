@@ -1,8 +1,8 @@
 {
-  "versionCode": 231,
-  "versionName": "2.11.79",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.79.apk",
-  "sha256": "fbf49edf566323f48d05a5665e777d844cafa8ba089d842822613b63d30a4045",
-  "size": 5661361,
-  "notes": "2.11.79:\n- 4K: sin pantalla negra al llenar el búfer (queda «Cargando» con título y estado hasta la imagen).\n- 4K: vuelve a funcionar sin disco, como la 2.11.77 (la 2.11.78 se trababa).\n- 4K: el menú ya no se prepara a mitad del video (evita congelados).\n- Registro de subtítulos repetidos."
+  "versionCode": 232,
+  "versionName": "2.11.80",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.80.apk",
+  "sha256": "5b234ca2b53287c7138600cf9728aa3f857795b0a7025aae6c833b8ed78dd94c",
+  "size": 5661366,
+  "notes": "2.11.80:\n- 4K: pantalla de carga fija desde Ver hasta la imagen, con la foto de la ficha completa, título, estado y aro (sin pantallas negras).\n- Registro del tiempo que tarda en abrir el menú del reproductor."
 }
