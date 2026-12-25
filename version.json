@@ -1,8 +1,8 @@
 {
-  "versionCode": 232,
-  "versionName": "2.11.80",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.80.apk",
-  "sha256": "5b234ca2b53287c7138600cf9728aa3f857795b0a7025aae6c833b8ed78dd94c",
-  "size": 5661366,
-  "notes": "2.11.80:\n- 4K: pantalla de carga fija desde Ver hasta la imagen, con la foto de la ficha completa, título, estado y aro (sin pantallas negras).\n- Registro del tiempo que tarda en abrir el menú del reproductor."
+  "versionCode": 233,
+  "versionName": "2.11.81",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.81.apk",
+  "sha256": "146f28016c2addac88ecda31a5d4e445f1cf3225ab8a965a94cef759e0a9ca58",
+  "size": 5677745,
+  "notes": "2.11.81:\n- 4K: la pantalla de carga también tapa el cambio a una fuente 4K y la reconexión, y espera 5 s de búfer antes de mostrar.\n- 4K: se suelta más memoria antes de empezar y el fondo espera 60 s de video estable.\n- Un cierre sin aviso por corte de wifi o poca memoria ya no castiga la fuente.\n- Más registro: eventos clave aparte, cierres sin aviso, velocidad real de la línea, menú y arranque."
 }
