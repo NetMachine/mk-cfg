@@ -1,8 +1,8 @@
 {
-  "versionCode": 234,
-  "versionName": "2.11.82",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.82.apk",
-  "sha256": "65a0de4e0706a70648673dac9c08d3dd548a92b37f25e52f242860543b8ef1d5",
-  "size": 5677751,
-  "notes": "2.11.82:\n- 4K ancho (cinemascope) reconocido: espera 5 s de búfer antes de mostrar, también al cambiar de fuente o reconectar.\n- Fuentes que dicen 4K pero son 1080p ya no activan el modo 4K.\n- TV en vivo suelta más memoria cuando el 4K deja poca RAM libre.\n- Menú más liviano en 4K."
+  "versionCode": 235,
+  "versionName": "2.11.83",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.83.apk",
+  "sha256": "d3f30fad729623435afcf8bf4775e6be7c6a7bc48a4fdcdce14206ccd38be65d",
+  "size": 5677736,
+  "notes": "2.11.83:\n- Carga con la foto de la ficha en todas las resoluciones: la capa oscura se desvanece al entrar, vuelve con la descripción y al final se funde al video.\n- Menú del reproductor listo desde la carga.\n- 4K: Películas y TV en vivo sueltan mucha más memoria; si aun así el equipo no da, sigue sola en 1080p en el mismo punto.\n- Al cerrar el 4K, TV en vivo se prepara de antemano.\n- La carga ya no queda pegada cuando se cambia de fuente."
 }
