@@ -1,8 +1,8 @@
 {
-  "versionCode": 241,
-  "versionName": "2.11.89",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.89.apk",
-  "sha256": "b7da4d572c328dd86b92d15fd169aaba47a30994313c42b6fa608d1c783411d5",
-  "size": 5677744,
-  "notes": "2.11.89:\n- Más RAM para Películas y Series: TV en vivo libera memoria durante el video.\n- Cierra solas las apps de terceros en segundo plano (equipos de 1 GB).\n- Ajustes › Procesos del sistema: ver lo que corre y cerrar lo innecesario.\n- Transición de escena entre las cargas del video.\n- No descarta fuentes que siguen enviando datos."
+  "versionCode": 242,
+  "versionName": "2.11.90",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.90.apk",
+  "sha256": "c2dcac3de69a3c3c37bdf96b181c7e3bce0e0a507fa71047d8a8d726de865ca7",
+  "size": 5694162,
+  "notes": "2.11.90:\n- Ajustes › Procesos del sistema: por app, cerrar, ficha de Android, desinstalar o comando (root).\n- Las apps que se reabren solas ya no se cierran en bucle.\n- Arranque y tareas de fondo más espaciadas: TV en vivo más fluida.\n- Películas y Series: menos trabajo en el hilo principal."
 }
