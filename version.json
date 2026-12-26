@@ -1,8 +1,8 @@
 {
-  "versionCode": 235,
-  "versionName": "2.11.83",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.83.apk",
-  "sha256": "d3f30fad729623435afcf8bf4775e6be7c6a7bc48a4fdcdce14206ccd38be65d",
-  "size": 5677736,
-  "notes": "2.11.83:\n- Carga con la foto de la ficha en todas las resoluciones: la capa oscura se desvanece al entrar, vuelve con la descripción y al final se funde al video.\n- Menú del reproductor listo desde la carga.\n- 4K: Películas y TV en vivo sueltan mucha más memoria; si aun así el equipo no da, sigue sola en 1080p en el mismo punto.\n- Al cerrar el 4K, TV en vivo se prepara de antemano.\n- La carga ya no queda pegada cuando se cambia de fuente."
+  "versionCode": 236,
+  "versionName": "2.11.84",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.84.apk",
+  "sha256": "92d1347b9d663cc44ce93a951b182a81d9074b72e1cf49ec5e5660e7c1bb51e5",
+  "size": 5677744,
+  "notes": "2.11.84:\n- 4K HDR en equipos de 1 GB: «Ver» va a la 1080p; la 4K HDR solo con «Versión 4K».\n- Al dejar una 4K pesada, solo pasa a copias ya medidas en 1080p o menos.\n- Mide la resolución real de las copias al abrir una ficha y en reposo (Mi lista y Seguir viendo).\n- TV en vivo se cierra menos durante el 4K y vuelve más rápido."
 }
