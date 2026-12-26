@@ -1,8 +1,8 @@
 {
-  "versionCode": 238,
-  "versionName": "2.11.86",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.86.apk",
-  "sha256": "28a9c4f7dea255bb7926b4a7b3a5350d55fec1cad2f1c8285878e41b6891010d",
-  "size": 5677743,
-  "notes": "2.11.86:\n- Las películas parten con imagen y audio a la vez.\n- Barra del reproductor sin carátula ni logotipo (más liviana).\n- Al volver a Inicio la carátula queda en su lugar.\n- Al volver a la ficha, responde apenas se va «Cargando»."
+  "versionCode": 239,
+  "versionName": "2.11.87",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.87.apk",
+  "sha256": "f7438a73ae2ae5ab6fd4f444ae35b4f545fa3b4ed2cb629c7c173afce69a3cd1",
+  "size": 5677754,
+  "notes": "2.11.87:\n- Las películas parten sin esperas extra; el sonido entra junto con la imagen.\n- Monitor de rendimiento más liviano (menos trabajo de fondo)."
 }
