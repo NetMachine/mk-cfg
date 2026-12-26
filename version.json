@@ -1,8 +1,8 @@
 {
-  "versionCode": 237,
-  "versionName": "2.11.85",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.85.apk",
-  "sha256": "81ebbace09f6f52c9ada9b9c63eab976ccb7d62517afb8bae90a759dd6ab58e2",
-  "size": 5677739,
-  "notes": "2.11.85:\n- Películas usa menos memoria al reproducir cualquier video (no solo 4K) en equipos de 1 GB.\n- Menos trabajo en el hilo principal durante el video.\n- Menú del reproductor más liviano al moverse."
+  "versionCode": 238,
+  "versionName": "2.11.86",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.86.apk",
+  "sha256": "28a9c4f7dea255bb7926b4a7b3a5350d55fec1cad2f1c8285878e41b6891010d",
+  "size": 5677743,
+  "notes": "2.11.86:\n- Las películas parten con imagen y audio a la vez.\n- Barra del reproductor sin carátula ni logotipo (más liviana).\n- Al volver a Inicio la carátula queda en su lugar.\n- Al volver a la ficha, responde apenas se va «Cargando»."
 }
