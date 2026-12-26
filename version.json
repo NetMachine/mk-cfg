@@ -1,8 +1,8 @@
 {
-  "versionCode": 236,
-  "versionName": "2.11.84",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.84.apk",
-  "sha256": "92d1347b9d663cc44ce93a951b182a81d9074b72e1cf49ec5e5660e7c1bb51e5",
-  "size": 5677744,
-  "notes": "2.11.84:\n- 4K HDR en equipos de 1 GB: «Ver» va a la 1080p; la 4K HDR solo con «Versión 4K».\n- Al dejar una 4K pesada, solo pasa a copias ya medidas en 1080p o menos.\n- Mide la resolución real de las copias al abrir una ficha y en reposo (Mi lista y Seguir viendo).\n- TV en vivo se cierra menos durante el 4K y vuelve más rápido."
+  "versionCode": 237,
+  "versionName": "2.11.85",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.85.apk",
+  "sha256": "81ebbace09f6f52c9ada9b9c63eab976ccb7d62517afb8bae90a759dd6ab58e2",
+  "size": 5677739,
+  "notes": "2.11.85:\n- Películas usa menos memoria al reproducir cualquier video (no solo 4K) en equipos de 1 GB.\n- Menos trabajo en el hilo principal durante el video.\n- Menú del reproductor más liviano al moverse."
 }
