@@ -1,8 +1,8 @@
 {
-  "versionCode": 243,
-  "versionName": "2.11.91",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.91.apk",
-  "sha256": "2c937f35e1ece302b90220434a8b8b6f4cf1783bc60dfed81cb819a9f3f463d7",
-  "size": 5694162,
-  "notes": "2.11.91:\n- Películas: se corrige el congelado de varios segundos al entrar.\n- Mantiene lo de la 2.11.90: menú por app en Procesos del sistema, apps que se reabren solas ya no se cierran en bucle, arranque más espaciado."
+  "versionCode": 244,
+  "versionName": "2.11.92",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.92.apk",
+  "sha256": "37f506f519be13c6cd2f6bdfd474f4a990c52de49166ce3172268ccf0f18877f",
+  "size": 5694146,
+  "notes": "2.11.92:\n- Vuelve al rendimiento de la 2.11.89 (Películas sin congelados al entrar).\n- Mantiene: menú por app en Procesos del sistema y apps que se reabren solas ya no se cierran en bucle."
 }
