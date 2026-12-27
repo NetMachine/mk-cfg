@@ -1,8 +1,8 @@
 {
-  "versionCode": 246,
-  "versionName": "2.11.94",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.94.apk",
-  "sha256": "ae37e3d0b89d8e31ea255d69102a8d8f38891de4f378aa24d8b6f8ceee9323f5",
-  "size": 17405108,
-  "notes": "2.11.94:\n- TV en vivo más fluida: la verificación de canales en espera ya no anima mientras ves un canal."
+  "versionCode": 247,
+  "versionName": "2.11.95",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.95.apk",
+  "sha256": "913941c534fa27ae6320adfbc159cb12ed59107901e307466b9ca4c389bf094b",
+  "size": 17410937,
+  "notes": "2.11.95:\n- Arreglado: al volver de Películas/Series el canal sonaba sin imagen (había dos TV en vivo abiertas).\n- Si un canal suena sin imagen, la app vuelve a conectar la imagen sola.\n- Lista de canales más fluida al recorrerla.\n- El indicador de verificación vuelve a girar, sin frenar la interfaz.\n- Las claves de fichas y subtítulos pasan solas entre tus equipos por la nube cifrada.\n- La versión del logo ya no tapa el texto de inicio."
 }
