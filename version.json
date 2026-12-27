@@ -1,8 +1,8 @@
 {
-  "versionCode": 244,
-  "versionName": "2.11.92",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.92.apk",
-  "sha256": "37f506f519be13c6cd2f6bdfd474f4a990c52de49166ce3172268ccf0f18877f",
-  "size": 5694146,
-  "notes": "2.11.92:\n- Vuelve al rendimiento de la 2.11.89 (Películas sin congelados al entrar).\n- Mantiene: menú por app en Procesos del sistema y apps que se reabren solas ya no se cierran en bucle."
+  "versionCode": 245,
+  "versionName": "2.11.93",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.93.apk",
+  "sha256": "9c622907c3269fdb698ff9053a66c26256429ff0677d25815a287c390dbe13e7",
+  "size": 17404410,
+  "notes": "2.11.93:\n- Sonido en canales y películas en equipos sin decodificador MP2/AC3/E-AC3 (audio por software solo de respaldo).\n- Equipos de gama baja con Android 8+ usan el modo liviano automáticamente."
 }
