@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "kind": "imk-keys",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 310000,
+ "alg": "AES-256-GCM",
+ "salt": "\/rJu5Z7H2C45z4YyYkNiAQ==",
+ "iv": "BMOhUaBNQHu1sGFu",
+ "ct": "O3CKJg9SHBkhrlyG\/m1CBC5Od+OKvW0qNrJ6YmS2n9omq23g3xV0C9uazoDBt4sgoCPrc87rPOxQ+mgd5Z259uuOQsGjSqEYxAsRLfGes8DJPH4MoJsT\/oMxI2siVWYbtO+oXxC\/iOsiEYUrCe04GkUA\/P5OnmcwaF2LxT1Vc+KIA72U1frZFiW11JxebqG4mHxlpZGmdF3VNI6wMrqSCwHU6wGBJJoZ\/K2i2xj8nGghzTajnd2Yfaq5V5frJSEW9ueBMp2\/WqzVoNyp8dO2vTYBDbZuLqlnqw0JyHljJsERpOmc31FBJeikn2\/TWrEIK\/jyHbX9AEg2fWAAnZXMQ52pQ+zqqy4ZiT7xGIiRHDYVqXCrJqVfX2hXyRRWfd+r0uCRBuCrHubF17ynS6zGx0xa+kAAnvOumvainsDDALr1wo0b8m8Hxz7LASVcwvPhNN8KvcBkFL2kVtAeWaEm+EophbIQQePak0Y2N01sXJuTDcX8vMjWVTAMcsC\/WHhqFr5JUrAWs6+4fOIIeKECS6GbQ4t6gSiUECClXPXX6Xl+cIEs76BTIQylCgJcptXjQkTQ63jXYlvfiytAaIBJHyAY6ndsCQYCP2ENqKtam7pItadrqtHXgrhiOTbNSLgBk6ymwrqDwHEpKpTJaAQ="
+}
