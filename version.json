@@ -1,8 +1,8 @@
 {
-  "versionCode": 250,
-  "versionName": "2.11.98",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.98.apk",
-  "sha256": "69d60451f2feb66a454b5069af12f87319342e6d8bcc1297c7f993309e0fd817",
-  "size": 17430421,
-  "notes": "2.11.98:\n- Arreglado: en algunos decos el logo de inicio se veía negro (el video queda oculto mientras está el logo)."
+  "versionCode": 251,
+  "versionName": "2.11.99",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.99.apk",
+  "sha256": "74474f8d64b5e99a495d8ce52eba831bacaba17a9c15a26831a4e3c843b67689",
+  "size": 17430700,
+  "notes": "2.11.99:\n- Películas: la pantalla de carga existe solo mientras carga (ya no queda una capa encima del video) y se dibuja del tamaño real de la pantalla (arregla la carga chica en algunos decos)."
 }
