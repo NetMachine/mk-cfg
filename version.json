@@ -1,8 +1,8 @@
 {
-  "versionCode": 247,
-  "versionName": "2.11.95",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.95.apk",
-  "sha256": "913941c534fa27ae6320adfbc159cb12ed59107901e307466b9ca4c389bf094b",
-  "size": 17410937,
-  "notes": "2.11.95:\n- Arreglado: al volver de Películas/Series el canal sonaba sin imagen (había dos TV en vivo abiertas).\n- Si un canal suena sin imagen, la app vuelve a conectar la imagen sola.\n- Lista de canales más fluida al recorrerla.\n- El indicador de verificación vuelve a girar, sin frenar la interfaz.\n- Las claves de fichas y subtítulos pasan solas entre tus equipos por la nube cifrada.\n- La versión del logo ya no tapa el texto de inicio."
+  "versionCode": 248,
+  "versionName": "2.11.96",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.96.apk",
+  "sha256": "95bb3c06c91e3bb9eb758ec2b72aa606aa206470af8da7d4cfacaad7ab2f2c69",
+  "size": 17429266,
+  "notes": "2.11.96:\n- Logo de inicio igual en todos los equipos, con la versión abajo.\n- La pantalla se ajusta sola a los cuadros por segundo de cada canal (menos tirones).\n- Si un canal suena sin imagen, la app prueba otro decodificador sola y lo recuerda.\n- Diálogos sin oscurecido sobre el video.\n- La barra de información ya no se redibuja sin fin."
 }
