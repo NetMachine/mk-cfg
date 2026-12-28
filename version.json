@@ -1,8 +1,22 @@
 {
-  "versionCode": 252,
-  "versionName": "2.11.100",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.100.apk",
-  "sha256": "da8ce5ab4e7d2962b75c950dcd86f12f22c847655c6ce8f6bec1d66ebe41b10f",
-  "size": 17434591,
-  "notes": "2.11.100:\n- Más fluido con video: la pantalla de atrás queda quieta mientras ves TV a pantalla completa.\n- La verificación de canales y la guía no recargan la pantalla mientras ves.\n- Menos escrituras a disco y menos mediciones en segundo plano."
+  "versionCode": 253,
+  "versionName": "2.11.101",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.101.apk",
+  "sha256": "6ca6fee34964a99f04c70ee7db204b99a56f717abb442f4711d2fe219f307585",
+  "size": 17455755,
+  "dm": [
+    {
+      "minApi": 28,
+      "maxApi": 30,
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.101-api28.dm",
+      "sha256": "0b80ffc62c6ed609ea536ad3cdad866f2ab4bdf0e17ab4170dc7209840958853"
+    },
+    {
+      "minApi": 31,
+      "maxApi": 2147483647,
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.101-api31.dm",
+      "sha256": "8849917d5f805a82a39572f44c259814dccb6d27191831baa6a79b25668beb1b"
+    }
+  ],
+  "notes": "2.11.101:\n- TV en vivo más pareja: velocidad fija como VLC (sin tirones de ritmo) y menos cortes.\n- Filas de iMonkey en el inicio de Android TV (Destacados, Estrenos, Canales y Seguir viendo).\n- Ajustes: el selector ya no queda atrapado en el buscador.\n- Próximas actualizaciones se instalan ya optimizadas."
 }
