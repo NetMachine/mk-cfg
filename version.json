@@ -1,22 +1,22 @@
 {
-  "versionCode": 255,
-  "versionName": "2.11.103",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103.apk",
-  "sha256": "aa2e885c4eff7d660e5e03f663455115e8c244085aba8513a2a90e86e4c49bfa",
-  "size": 17458541,
+  "versionCode": 256,
+  "versionName": "2.11.104",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.104.apk",
+  "sha256": "d2f244de007a804d9b00cd777198cc5fd893970162b74eb44876a5be1df20c2d",
+  "size": 17457184,
   "dm": [
     {
       "minApi": 28,
       "maxApi": 30,
-      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103-api28.dm",
-      "sha256": "6f2cd50e4369483c03aac611cc32817864f3e180a16c1aee47661904c8fd27ab"
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.104-api28.dm",
+      "sha256": "9a95b8863053aad9d4866fe7d5b32f3d2f45ec562e9c243f382c89d776f8f979"
     },
     {
       "minApi": 31,
       "maxApi": 2147483647,
-      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103-api31.dm",
-      "sha256": "804f387b1384891c2b79cc3104dd6d02b3f62cda8c0b34c98d64a1825af7fd52"
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.104-api31.dm",
+      "sha256": "1c02a5b3fa0735e6d84e7a7f7e180a7ee9bddb18ecef695dc4950666c212bad8"
     }
   ],
-  "notes": "2.11.103:\n- TV en vivo sigue con el decodificador normal después de cerrar o actualizar la app (antes pasaba a software y se trababa).\n- Películas elegidas en el inicio de Android TV ya abren bien.\n- El logo de inicio gasta menos mientras espera el video."
+  "notes": "2.11.104:\n- Corregido un cierre al abrir la app.\n- Las películas del inicio de Android TV abren directo la reproducción y al salir vuelves al inicio.\n- Las filas del inicio traen sinopsis, fondo, logo, año, género y duración."
 }
