@@ -1,22 +1,22 @@
 {
-  "versionCode": 254,
-  "versionName": "2.11.102",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.102.apk",
-  "sha256": "0771f3a96121671ce75999bc25955ffd028b8c3dd6da3c789200b09498a90a2a",
-  "size": 17455084,
+  "versionCode": 255,
+  "versionName": "2.11.103",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103.apk",
+  "sha256": "aa2e885c4eff7d660e5e03f663455115e8c244085aba8513a2a90e86e4c49bfa",
+  "size": 17458541,
   "dm": [
     {
       "minApi": 28,
       "maxApi": 30,
-      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.102-api28.dm",
-      "sha256": "6892d636908f62c87f6957de0b0db9d68ca6964bf4a8983b80c51a242a3abc39"
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103-api28.dm",
+      "sha256": "6f2cd50e4369483c03aac611cc32817864f3e180a16c1aee47661904c8fd27ab"
     },
     {
       "minApi": 31,
       "maxApi": 2147483647,
-      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.102-api31.dm",
-      "sha256": "33fa527e3e4c2ad3d601944e578214941290d6a408e5f2b71c23d1841b2a8d3e"
+      "url": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.103-api31.dm",
+      "sha256": "804f387b1384891c2b79cc3104dd6d02b3f62cda8c0b34c98d64a1825af7fd52"
     }
   ],
-  "notes": "2.11.102:\n- Filas de iMonkey en el inicio de Android TV: ahora sí se pueden escribir (faltaba un permiso).\n- Las filas se actualizan al salir de la app al inicio."
+  "notes": "2.11.103:\n- TV en vivo sigue con el decodificador normal después de cerrar o actualizar la app (antes pasaba a software y se trababa).\n- Películas elegidas en el inicio de Android TV ya abren bien.\n- El logo de inicio gasta menos mientras espera el video."
 }
