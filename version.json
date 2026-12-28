@@ -1,8 +1,8 @@
 {
-  "versionCode": 251,
-  "versionName": "2.11.99",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.99.apk",
-  "sha256": "74474f8d64b5e99a495d8ce52eba831bacaba17a9c15a26831a4e3c843b67689",
-  "size": 17430700,
-  "notes": "2.11.99:\n- Películas: la pantalla de carga existe solo mientras carga (ya no queda una capa encima del video) y se dibuja del tamaño real de la pantalla (arregla la carga chica en algunos decos)."
+  "versionCode": 252,
+  "versionName": "2.11.100",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.100.apk",
+  "sha256": "da8ce5ab4e7d2962b75c950dcd86f12f22c847655c6ce8f6bec1d66ebe41b10f",
+  "size": 17434591,
+  "notes": "2.11.100:\n- Más fluido con video: la pantalla de atrás queda quieta mientras ves TV a pantalla completa.\n- La verificación de canales y la guía no recargan la pantalla mientras ves.\n- Menos escrituras a disco y menos mediciones en segundo plano."
 }
