@@ -1,8 +1,8 @@
 {
-  "versionCode": 249,
-  "versionName": "2.11.97",
-  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.97.apk",
-  "sha256": "f064d8a14530b21ede6dda54a169a6e625dcd5544d1334945f447706b403c5d2",
-  "size": 17430298,
-  "notes": "2.11.97:\n- Películas/Series: la primera vez ya no entra vacía; la carga sigue hasta tener el catálogo y Atrás siempre sale.\n- Menos carátulas a la vez al entrar (más fluido).\n- Registro de cuadros saltados del video en TV en vivo para encontrar los tirones."
+  "versionCode": 250,
+  "versionName": "2.11.98",
+  "apkUrl": "https://raw.githubusercontent.com/NetMachine/mk-cfg/main/iMonkeyTV-2.11.98.apk",
+  "sha256": "69d60451f2feb66a454b5069af12f87319342e6d8bcc1297c7f993309e0fd817",
+  "size": 17430421,
+  "notes": "2.11.98:\n- Arreglado: en algunos decos el logo de inicio se veía negro (el video queda oculto mientras está el logo)."
 }
